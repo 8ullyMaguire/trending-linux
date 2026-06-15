@@ -1,0 +1,11 @@
+# Output directories
+test_out/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data (published separately)
+data/
