@@ -14,19 +14,22 @@ Editors, Terminal Emulators, Window Managers, etc.) from the pkgstats API, calcu
 
 ## Latest Trends (2026-06-15)
 
-| Category | #1 | Slope | #2 | Slope | #3 | Slope |
-|----------|------|-------|------|-------|------|-------|
-| Browsers | `firefox` | +1.57 | `zen-browser-bin` | +0.57 | `brave-bin` | +0.44 |
-| Desktop Environments | `plasma-workspace` | +0.95 | `cosmic-session` | +0.07 | `sugar` | -0.00 |
-| Editors | `vim` | +1.50 | `neovim` | +1.30 | `gnome-text-editor` | +1.00 |
-| File Managers | `dolphin` | +0.96 | `nemo` | +0.88 | `thunar` | +0.72 |
-| IM Clients | `discord` | +0.60 | `telegram-desktop` | +0.33 | `signal-desktop` | +0.25 |
-| Shells | `zsh` | +0.60 | `fish` | +0.57 | `bash` | +0.05 |
-| System Languages | `clang` | +1.52 | `gcc` | +0.82 | `rust` | +0.77 |
-| Terminal Emulators | `kitty` | +1.42 | `foot` | +1.29 | `konsole` | +0.83 |
-| Window Managers | `hyprland` | +1.44 | `niri` | +0.57 | `labwc` | +0.13 |
+| # | Package | Category | Slope | Current |
+|---|---------|----------|-------|---------|
+| 1 | `firefox` | Browsers | +1.57 | 71.4% |
+| 2 | `clang` | System Languages | +1.53 | 77.3% |
+| 3 | `vim` | Editors | +1.50 | 69.7% |
+| 4 | `hyprland` | Window Managers | +1.44 | 21.8% |
+| 5 | `kitty` | Terminal Emulators | +1.42 | 32.9% |
+| 6 | `neovim` | Editors | +1.30 | 45.4% |
+| 7 | `foot` | Terminal Emulators | +1.29 | 16.8% |
+| 8 | `dolphin` | File Managers | +0.97 | 44.2% |
+| 9 | `plasma-workspace` | Desktop Environments | +0.95 | 43.8% |
+| 10 | `nemo` | File Managers | +0.88 | 11.9% |
 
-*Slope = percentage points gained per month (linear regression, 6mo window)*
+*Slope = percentage points gained per month (linear regression, 6mo window)
+
+Full results by category: [`trending.json`](https://git.disroot.org/hirrolot19/trending-linux-packages-data/src/branch/main/trending.json) | [`TRENDING.md`](https://git.disroot.org/hirrolot19/trending-linux-packages-data/src/branch/main/TRENDING.md)*
 
 ## Files
 

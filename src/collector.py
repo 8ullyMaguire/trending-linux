@@ -208,7 +208,7 @@ def build_category_data(cat, start_month, end_month):
     return results
 
 
-def format_markdown(all_data, end_month):
+def format_markdown(all_data, end_month, overall_trending=None):
     """Generate README-like markdown output."""
     now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     nl = chr(10)
@@ -225,6 +225,22 @@ def format_markdown(all_data, end_month):
         "---",
         "",
     ]
+
+    # Overall trending section (across all categories)
+    if overall_trending:
+        lines.append("## Overall Trending")
+        lines.append("")
+        lines.append("| Rank | Package | Category | Current Pop. | 6mo Ago Pop. | Slope (pts/mo) | R-squared |")
+        lines.append("|------|---------|----------|-------------|-------------|----------------|-----------|")
+        for i, pkg in enumerate(overall_trending[:20], 1):
+            slope_str = f"{pkg['slope']:+.4f}"
+            lines.append(
+                f"| {i} | `{pkg['package']}` | {pkg['category']} | {pkg['last_pop']}% | "
+                f"{pkg['first_pop']}% | {slope_str} | {pkg['r_squared']} |"
+            )
+        lines.append("")
+        lines.append("---")
+        lines.append("")
 
     for cat_name, cat_data in all_data:
         if not cat_data:
@@ -249,9 +265,11 @@ def format_markdown(all_data, end_month):
     return nl.join(lines)
 
 
-def format_json(all_data):
+def format_json(all_data, overall_trending=None):
     """Generate JSON output with full data."""
-    output = {}
+    output = OrderedDict()
+    if overall_trending:
+        output["_overall"] = overall_trending[:50]
     for cat_name, cat_data in all_data:
         output[cat_name] = cat_data
     return json.dumps(output, indent=2)
@@ -271,14 +289,23 @@ def main():
         all_data[cat["name"]] = data
         print(f"  -> {len(data)} packages with sufficient data", flush=True)
 
+    # Build overall trending (merge all categories, tag with category name)
+    overall = []
+    for cat in CATEGORIES:
+        cat_data = all_data.get(cat["name"], [])
+        for entry in cat_data:
+            overall.append({**entry, "category": cat["name"]})
+    overall.sort(key=lambda r: r["slope"], reverse=True)
+    print(f"Overall trending: {len(overall)} packages across all categories", flush=True)
+
     # Write markdown
-    md = format_markdown(all_data.items(), end_m)
+    md = format_markdown(all_data.items(), end_m, overall_trending=overall)
     md_path = os.path.join(out_dir, "TRENDING.md")
     with open(md_path, "w") as f:
         f.write(md)
 
     # Write JSON
-    js = format_json(all_data.items())
+    js = format_json(all_data.items(), overall_trending=overall)
     js_path = os.path.join(out_dir, "trending.json")
     with open(js_path, "w") as f:
         f.write(js)
