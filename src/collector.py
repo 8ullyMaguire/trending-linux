@@ -409,11 +409,14 @@ def main():
         all_data[group_name] = data
         print(f"  -> {len(data)} packages with sufficient data", flush=True)
 
-    # Build overall trending
+    # Build overall trending (dedup by package name, keep highest slope)
+    seen_pkgs = set()
     overall = []
     for group_name, group_data in all_data.items():
         for entry in group_data:
-            overall.append({**entry, "category": group_name})
+            if entry["package"] not in seen_pkgs:
+                seen_pkgs.add(entry["package"])
+                overall.append({**entry, "category": group_name})
     overall.sort(key=lambda r: r["slope"], reverse=True)
     print(f"Overall trending: {len(overall)} packages across all categories", flush=True)
 
