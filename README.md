@@ -2,44 +2,48 @@
 
 Auto-updated trending Linux packages by category, ranked by popularity growth.
 
-**Data:** [trending-linux-packages-data](https://git.disroot.org/hirrolot19/trending-linux-packages-data)
+**Data repo:** [trending-linux-packages-data](https://git.disroot.org/hirrolot19/trending-linux-packages-data)
+**Source API:** [pkgstats.archlinux.de](https://pkgstats.archlinux.de/)
+**Categories:** [AppStream](https://www.freedesktop.org/wiki/Distributions/AppStream/) metadata + curated lists for Window Managers, Shells, etc.
 
-**Source:** [pkgstats.archlinux.de](https://pkgstats.archlinux.de/) API
+## How It Works
 
-## What This Does
+1. Parses AppStream XML data from Manjaro/Arch repos to get ALL application packages
+   (desktop-application + console-application types) mapped to Pamac-style categories
+2. Adds curated categories for packages AppStream doesn't cover (WM, shells, terminals)
+3. Fetches 6 months of monthly popularity data from pkgstats API for each package
+4. Computes linear regression slope (pts/mo) for each
+5. Ranks by slope within each category and overall
 
-Fetches monthly popularity data for Linux packages in curated categories (Browsers,
-Editors, Terminal Emulators, Window Managers, etc.) from the pkgstats API, calculates
-6-month linear regression slopes, and ranks packages by trend.
+## Coverage
 
-## Latest Trends (2026-06-15)
-
-| # | Package | Category | Slope | Current |
-|---|---------|----------|-------|---------|
-| 1 | `firefox` | Browsers | +1.57 | 71.4% |
-| 2 | `clang` | System Languages | +1.53 | 77.3% |
-| 3 | `vim` | Editors | +1.50 | 69.7% |
-| 4 | `hyprland` | Window Managers | +1.44 | 21.8% |
-| 5 | `kitty` | Terminal Emulators | +1.42 | 32.9% |
-| 6 | `neovim` | Editors | +1.30 | 45.4% |
-| 7 | `foot` | Terminal Emulators | +1.29 | 16.8% |
-| 8 | `dolphin` | File Managers | +0.97 | 44.2% |
-| 9 | `plasma-workspace` | Desktop Environments | +0.95 | 43.8% |
-| 10 | `nemo` | File Managers | +0.88 | 11.9% |
-
-*Slope = percentage points gained per month (linear regression, 6mo window)
-
-Full results by category: [`trending.json`](https://git.disroot.org/hirrolot19/trending-linux-packages-data/src/branch/main/trending.json) | [`TRENDING.md`](https://git.disroot.org/hirrolot19/trending-linux-packages-data/src/branch/main/TRENDING.md)*
+| Category | Packages | Source |
+|----------|----------|--------|
+| Audio & Video | 198 | AppStream |
+| Graphics & Photo | 120 | AppStream |
+| Productivity | 120 | AppStream |
+| Communication & News | 132 | AppStream |
+| Education & Science | 106 | AppStream |
+| Games | 158 | AppStream |
+| Utilities | 502 | AppStream |
+| Development | 174 | AppStream |
+| Browsers | 4 | Curated (after dedup) |
+| Window Managers | 31 | Curated |
+| Desktop Environments | 14 | Curated |
+| Shells | 10 | Curated |
+| Editors | 11 | Curated (after dedup) |
+| File Managers | 2 | Curated (after dedup) |
+| Instant Messaging | 14 | Curated (after dedup) |
+| System Languages | 10 | Curated |
+| **Total** | **~1600** | |
 
 ## Files
 
-- `src/collector.py` — Main collector that fetches data and computes trends
-- `scripts/push_data.sh` — Script to push generated data to the data repo
-- `TRENDING.md` / `trending.json` — (in data repo) Latest results
+- `src/collector.py` — Main collector script
+- `scripts/push_data.sh` — Push generated data to data repo
 
 ## Usage
 
 ```bash
-# Run the collector
-OUTPUT_DIR=./data python src/collector.py
+OUTPUT_DIR=./data python3 src/collector.py
 ```

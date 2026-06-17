@@ -1,0 +1,8542 @@
+{
+  "_overall": [
+    {
+      "package": "firefox",
+      "slope": 1.5736,
+      "r_squared": 0.8739,
+      "first_pop": 62.57,
+      "last_pop": 71.36,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 62.57
+        },
+        {
+          "month": 202601,
+          "pop": 60.57
+        },
+        {
+          "month": 202602,
+          "pop": 65.54
+        },
+        {
+          "month": 202603,
+          "pop": 65.74
+        },
+        {
+          "month": 202604,
+          "pop": 66.35
+        },
+        {
+          "month": 202605,
+          "pop": 69.01
+        },
+        {
+          "month": 202606,
+          "pop": 71.36
+        }
+      ],
+      "category": "Browsers"
+    },
+    {
+      "package": "clang",
+      "slope": 1.5254,
+      "r_squared": 0.9672,
+      "first_pop": 67.73,
+      "last_pop": 77.26,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 67.73
+        },
+        {
+          "month": 202601,
+          "pop": 68.82
+        },
+        {
+          "month": 202602,
+          "pop": 71.81
+        },
+        {
+          "month": 202603,
+          "pop": 71.84
+        },
+        {
+          "month": 202604,
+          "pop": 73.05
+        },
+        {
+          "month": 202605,
+          "pop": 75.26
+        },
+        {
+          "month": 202606,
+          "pop": 77.26
+        }
+      ],
+      "category": "System Languages"
+    },
+    {
+      "package": "vim",
+      "slope": 1.5029,
+      "r_squared": 0.8074,
+      "first_pop": 60.39,
+      "last_pop": 69.74,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 60.39
+        },
+        {
+          "month": 202601,
+          "pop": 61.54
+        },
+        {
+          "month": 202602,
+          "pop": 67.06
+        },
+        {
+          "month": 202603,
+          "pop": 67.83
+        },
+        {
+          "month": 202604,
+          "pop": 68.11
+        },
+        {
+          "month": 202605,
+          "pop": 68.03
+        },
+        {
+          "month": 202606,
+          "pop": 69.74
+        }
+      ],
+      "category": "Editors"
+    },
+    {
+      "package": "hyprland",
+      "slope": 1.4386,
+      "r_squared": 0.9093,
+      "first_pop": 13.97,
+      "last_pop": 21.75,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 13.97
+        },
+        {
+          "month": 202601,
+          "pop": 14.84
+        },
+        {
+          "month": 202602,
+          "pop": 18.22
+        },
+        {
+          "month": 202603,
+          "pop": 19.58
+        },
+        {
+          "month": 202604,
+          "pop": 21.3
+        },
+        {
+          "month": 202605,
+          "pop": 21.77
+        },
+        {
+          "month": 202606,
+          "pop": 21.75
+        }
+      ],
+      "category": "Window Managers"
+    },
+    {
+      "package": "kitty",
+      "slope": 1.4218,
+      "r_squared": 0.9359,
+      "first_pop": 24.88,
+      "last_pop": 32.92,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 24.88
+        },
+        {
+          "month": 202601,
+          "pop": 25.89
+        },
+        {
+          "month": 202602,
+          "pop": 29.03
+        },
+        {
+          "month": 202603,
+          "pop": 30.34
+        },
+        {
+          "month": 202604,
+          "pop": 31.88
+        },
+        {
+          "month": 202605,
+          "pop": 32.31
+        },
+        {
+          "month": 202606,
+          "pop": 32.92
+        }
+      ],
+      "category": "Terminal Emulators"
+    },
+    {
+      "package": "neovim",
+      "slope": 1.3043,
+      "r_squared": 0.9782,
+      "first_pop": 37.39,
+      "last_pop": 45.42,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 37.39
+        },
+        {
+          "month": 202601,
+          "pop": 39.3
+        },
+        {
+          "month": 202602,
+          "pop": 41.05
+        },
+        {
+          "month": 202603,
+          "pop": 41.13
+        },
+        {
+          "month": 202604,
+          "pop": 42.94
+        },
+        {
+          "month": 202605,
+          "pop": 44.57
+        },
+        {
+          "month": 202606,
+          "pop": 45.42
+        }
+      ],
+      "category": "Editors"
+    },
+    {
+      "package": "foot",
+      "slope": 1.2925,
+      "r_squared": 0.9295,
+      "first_pop": 9.55,
+      "last_pop": 16.8,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.55
+        },
+        {
+          "month": 202601,
+          "pop": 10.42
+        },
+        {
+          "month": 202602,
+          "pop": 13.12
+        },
+        {
+          "month": 202603,
+          "pop": 14.58
+        },
+        {
+          "month": 202604,
+          "pop": 16.08
+        },
+        {
+          "month": 202605,
+          "pop": 16.16
+        },
+        {
+          "month": 202606,
+          "pop": 16.8
+        }
+      ],
+      "category": "Terminal Emulators"
+    },
+    {
+      "package": "gnome-text-editor",
+      "slope": 0.9968,
+      "r_squared": 0.7683,
+      "first_pop": 11.23,
+      "last_pop": 16.3,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 11.23
+        },
+        {
+          "month": 202601,
+          "pop": 11.3
+        },
+        {
+          "month": 202602,
+          "pop": 14.65
+        },
+        {
+          "month": 202603,
+          "pop": 15.91
+        },
+        {
+          "month": 202604,
+          "pop": 17.05
+        },
+        {
+          "month": 202605,
+          "pop": 16.45
+        },
+        {
+          "month": 202606,
+          "pop": 16.3
+        }
+      ],
+      "category": "Editors"
+    },
+    {
+      "package": "dolphin",
+      "slope": 0.965,
+      "r_squared": 0.9233,
+      "first_pop": 38.66,
+      "last_pop": 44.24,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 38.66
+        },
+        {
+          "month": 202601,
+          "pop": 38.52
+        },
+        {
+          "month": 202602,
+          "pop": 41.46
+        },
+        {
+          "month": 202603,
+          "pop": 41.41
+        },
+        {
+          "month": 202604,
+          "pop": 41.94
+        },
+        {
+          "month": 202605,
+          "pop": 43.42
+        },
+        {
+          "month": 202606,
+          "pop": 44.24
+        }
+      ],
+      "category": "File Managers"
+    },
+    {
+      "package": "plasma-workspace",
+      "slope": 0.9475,
+      "r_squared": 0.9225,
+      "first_pop": 38.49,
+      "last_pop": 43.81,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 38.49
+        },
+        {
+          "month": 202601,
+          "pop": 38.36
+        },
+        {
+          "month": 202602,
+          "pop": 41.12
+        },
+        {
+          "month": 202603,
+          "pop": 41
+        },
+        {
+          "month": 202604,
+          "pop": 41.59
+        },
+        {
+          "month": 202605,
+          "pop": 43.41
+        },
+        {
+          "month": 202606,
+          "pop": 43.81
+        }
+      ],
+      "category": "Desktop Environments"
+    },
+    {
+      "package": "nemo",
+      "slope": 0.8807,
+      "r_squared": 0.8116,
+      "first_pop": 7.94,
+      "last_pop": 11.89,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 7.94
+        },
+        {
+          "month": 202601,
+          "pop": 7.44
+        },
+        {
+          "month": 202602,
+          "pop": 7.37
+        },
+        {
+          "month": 202603,
+          "pop": 10.16
+        },
+        {
+          "month": 202604,
+          "pop": 11.8
+        },
+        {
+          "month": 202605,
+          "pop": 11.63
+        },
+        {
+          "month": 202606,
+          "pop": 11.89
+        }
+      ],
+      "category": "File Managers"
+    },
+    {
+      "package": "konsole",
+      "slope": 0.8264,
+      "r_squared": 0.9356,
+      "first_pop": 34.46,
+      "last_pop": 39.07,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 34.46
+        },
+        {
+          "month": 202601,
+          "pop": 34.21
+        },
+        {
+          "month": 202602,
+          "pop": 36.53
+        },
+        {
+          "month": 202603,
+          "pop": 36.54
+        },
+        {
+          "month": 202604,
+          "pop": 37.24
+        },
+        {
+          "month": 202605,
+          "pop": 38.51
+        },
+        {
+          "month": 202606,
+          "pop": 39.07
+        }
+      ],
+      "category": "Terminal Emulators"
+    },
+    {
+      "package": "gcc",
+      "slope": 0.8236,
+      "r_squared": 0.9026,
+      "first_pop": 90.91,
+      "last_pop": 96.51,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 90.91
+        },
+        {
+          "month": 202601,
+          "pop": 91.52
+        },
+        {
+          "month": 202602,
+          "pop": 93.51
+        },
+        {
+          "month": 202603,
+          "pop": 94.02
+        },
+        {
+          "month": 202604,
+          "pop": 94.15
+        },
+        {
+          "month": 202605,
+          "pop": 94.33
+        },
+        {
+          "month": 202606,
+          "pop": 96.51
+        }
+      ],
+      "category": "System Languages"
+    },
+    {
+      "package": "kate",
+      "slope": 0.7746,
+      "r_squared": 0.882,
+      "first_pop": 32.04,
+      "last_pop": 36.33,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 32.04
+        },
+        {
+          "month": 202601,
+          "pop": 31.38
+        },
+        {
+          "month": 202602,
+          "pop": 34.19
+        },
+        {
+          "month": 202603,
+          "pop": 34.18
+        },
+        {
+          "month": 202604,
+          "pop": 34.63
+        },
+        {
+          "month": 202605,
+          "pop": 35.57
+        },
+        {
+          "month": 202606,
+          "pop": 36.33
+        }
+      ],
+      "category": "Editors"
+    },
+    {
+      "package": "rust",
+      "slope": 0.7707,
+      "r_squared": 0.9181,
+      "first_pop": 33.44,
+      "last_pop": 38.78,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 33.44
+        },
+        {
+          "month": 202601,
+          "pop": 34.62
+        },
+        {
+          "month": 202602,
+          "pop": 36.03
+        },
+        {
+          "month": 202603,
+          "pop": 35.7
+        },
+        {
+          "month": 202604,
+          "pop": 36.13
+        },
+        {
+          "month": 202605,
+          "pop": 37.35
+        },
+        {
+          "month": 202606,
+          "pop": 38.78
+        }
+      ],
+      "category": "System Languages"
+    },
+    {
+      "package": "thunar",
+      "slope": 0.7225,
+      "r_squared": 0.7391,
+      "first_pop": 21.05,
+      "last_pop": 26.36,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 21.05
+        },
+        {
+          "month": 202601,
+          "pop": 21.44
+        },
+        {
+          "month": 202602,
+          "pop": 24.08
+        },
+        {
+          "month": 202603,
+          "pop": 24.39
+        },
+        {
+          "month": 202604,
+          "pop": 23.98
+        },
+        {
+          "month": 202605,
+          "pop": 23.64
+        },
+        {
+          "month": 202606,
+          "pop": 26.36
+        }
+      ],
+      "category": "File Managers"
+    },
+    {
+      "package": "nano",
+      "slope": 0.7118,
+      "r_squared": 0.8888,
+      "first_pop": 65.57,
+      "last_pop": 70.18,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 65.57
+        },
+        {
+          "month": 202601,
+          "pop": 65.51
+        },
+        {
+          "month": 202602,
+          "pop": 67.33
+        },
+        {
+          "month": 202603,
+          "pop": 68.06
+        },
+        {
+          "month": 202604,
+          "pop": 67.97
+        },
+        {
+          "month": 202605,
+          "pop": 68.24
+        },
+        {
+          "month": 202606,
+          "pop": 70.18
+        }
+      ],
+      "category": "Editors"
+    },
+    {
+      "package": "micro",
+      "slope": 0.6864,
+      "r_squared": 0.995,
+      "first_pop": 9.43,
+      "last_pop": 13.62,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.43
+        },
+        {
+          "month": 202601,
+          "pop": 10.18
+        },
+        {
+          "month": 202602,
+          "pop": 11.09
+        },
+        {
+          "month": 202603,
+          "pop": 11.69
+        },
+        {
+          "month": 202604,
+          "pop": 12.18
+        },
+        {
+          "month": 202605,
+          "pop": 12.96
+        },
+        {
+          "month": 202606,
+          "pop": 13.62
+        }
+      ],
+      "category": "Editors"
+    },
+    {
+      "package": "zsh",
+      "slope": 0.6011,
+      "r_squared": 0.8699,
+      "first_pop": 49.26,
+      "last_pop": 53.43,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 49.26
+        },
+        {
+          "month": 202601,
+          "pop": 50.5
+        },
+        {
+          "month": 202602,
+          "pop": 51.87
+        },
+        {
+          "month": 202603,
+          "pop": 51.99
+        },
+        {
+          "month": 202604,
+          "pop": 52.57
+        },
+        {
+          "month": 202605,
+          "pop": 52.31
+        },
+        {
+          "month": 202606,
+          "pop": 53.43
+        }
+      ],
+      "category": "Shells"
+    },
+    {
+      "package": "discord",
+      "slope": 0.6,
+      "r_squared": 0.8262,
+      "first_pop": 26.84,
+      "last_pop": 30.33,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 26.84
+        },
+        {
+          "month": 202601,
+          "pop": 26.29
+        },
+        {
+          "month": 202602,
+          "pop": 28.87
+        },
+        {
+          "month": 202603,
+          "pop": 28.67
+        },
+        {
+          "month": 202604,
+          "pop": 28.86
+        },
+        {
+          "month": 202605,
+          "pop": 29.46
+        },
+        {
+          "month": 202606,
+          "pop": 30.33
+        }
+      ],
+      "category": "Instant Messaging Clients"
+    },
+    {
+      "package": "niri",
+      "slope": 0.5721,
+      "r_squared": 0.9877,
+      "first_pop": 4.54,
+      "last_pop": 7.93,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 4.54
+        },
+        {
+          "month": 202601,
+          "pop": 5.07
+        },
+        {
+          "month": 202602,
+          "pop": 6.03
+        },
+        {
+          "month": 202603,
+          "pop": 6.29
+        },
+        {
+          "month": 202604,
+          "pop": 6.96
+        },
+        {
+          "month": 202605,
+          "pop": 7.53
+        },
+        {
+          "month": 202606,
+          "pop": 7.93
+        }
+      ],
+      "category": "Window Managers"
+    },
+    {
+      "package": "fish",
+      "slope": 0.5693,
+      "r_squared": 0.9115,
+      "first_pop": 24.37,
+      "last_pop": 28.44,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 24.37
+        },
+        {
+          "month": 202601,
+          "pop": 25.77
+        },
+        {
+          "month": 202602,
+          "pop": 26.08
+        },
+        {
+          "month": 202603,
+          "pop": 25.92
+        },
+        {
+          "month": 202604,
+          "pop": 26.69
+        },
+        {
+          "month": 202605,
+          "pop": 27.33
+        },
+        {
+          "month": 202606,
+          "pop": 28.44
+        }
+      ],
+      "category": "Shells"
+    },
+    {
+      "package": "zen-browser-bin",
+      "slope": 0.5679,
+      "r_squared": 0.9101,
+      "first_pop": 5.92,
+      "last_pop": 9.49,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 5.92
+        },
+        {
+          "month": 202601,
+          "pop": 6.58
+        },
+        {
+          "month": 202602,
+          "pop": 8.06
+        },
+        {
+          "month": 202603,
+          "pop": 8.34
+        },
+        {
+          "month": 202604,
+          "pop": 8.73
+        },
+        {
+          "month": 202605,
+          "pop": 8.84
+        },
+        {
+          "month": 202606,
+          "pop": 9.49
+        }
+      ],
+      "category": "Browsers"
+    },
+    {
+      "package": "alacritty",
+      "slope": 0.51,
+      "r_squared": 0.9749,
+      "first_pop": 24.65,
+      "last_pop": 27.79,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 24.65
+        },
+        {
+          "month": 202601,
+          "pop": 24.92
+        },
+        {
+          "month": 202602,
+          "pop": 25.75
+        },
+        {
+          "month": 202603,
+          "pop": 25.85
+        },
+        {
+          "month": 202604,
+          "pop": 26.39
+        },
+        {
+          "month": 202605,
+          "pop": 27.03
+        },
+        {
+          "month": 202606,
+          "pop": 27.79
+        }
+      ],
+      "category": "Terminal Emulators"
+    },
+    {
+      "package": "brave-bin",
+      "slope": 0.445,
+      "r_squared": 0.8509,
+      "first_pop": 11.64,
+      "last_pop": 14.23,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 11.64
+        },
+        {
+          "month": 202601,
+          "pop": 11.89
+        },
+        {
+          "month": 202602,
+          "pop": 13.15
+        },
+        {
+          "month": 202603,
+          "pop": 13.7
+        },
+        {
+          "month": 202604,
+          "pop": 14.04
+        },
+        {
+          "month": 202605,
+          "pop": 13.79
+        },
+        {
+          "month": 202606,
+          "pop": 14.23
+        }
+      ],
+      "category": "Browsers"
+    },
+    {
+      "package": "rustup",
+      "slope": 0.4361,
+      "r_squared": 0.893,
+      "first_pop": 24.4,
+      "last_pop": 27.61,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 24.4
+        },
+        {
+          "month": 202601,
+          "pop": 25.47
+        },
+        {
+          "month": 202602,
+          "pop": 25.72
+        },
+        {
+          "month": 202603,
+          "pop": 25.58
+        },
+        {
+          "month": 202604,
+          "pop": 26.24
+        },
+        {
+          "month": 202605,
+          "pop": 26.5
+        },
+        {
+          "month": 202606,
+          "pop": 27.61
+        }
+      ],
+      "category": "System Languages"
+    },
+    {
+      "package": "mousepad",
+      "slope": 0.4296,
+      "r_squared": 0.4252,
+      "first_pop": 9.76,
+      "last_pop": 13.05,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.76
+        },
+        {
+          "month": 202601,
+          "pop": 8.89
+        },
+        {
+          "month": 202602,
+          "pop": 9.14
+        },
+        {
+          "month": 202603,
+          "pop": 9.47
+        },
+        {
+          "month": 202604,
+          "pop": 9.24
+        },
+        {
+          "month": 202605,
+          "pop": 9.92
+        },
+        {
+          "month": 202606,
+          "pop": 13.05
+        }
+      ],
+      "category": "Editors"
+    },
+    {
+      "package": "ghostty",
+      "slope": 0.4164,
+      "r_squared": 0.9162,
+      "first_pop": 9.18,
+      "last_pop": 12.06,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.18
+        },
+        {
+          "month": 202601,
+          "pop": 9.98
+        },
+        {
+          "month": 202602,
+          "pop": 10.57
+        },
+        {
+          "month": 202603,
+          "pop": 10.24
+        },
+        {
+          "month": 202604,
+          "pop": 10.81
+        },
+        {
+          "month": 202605,
+          "pop": 11.37
+        },
+        {
+          "month": 202606,
+          "pop": 12.06
+        }
+      ],
+      "category": "Terminal Emulators"
+    },
+    {
+      "package": "helium-browser-bin",
+      "slope": 0.3718,
+      "r_squared": 0.9862,
+      "first_pop": 0.91,
+      "last_pop": 3.08,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.91
+        },
+        {
+          "month": 202601,
+          "pop": 1.23
+        },
+        {
+          "month": 202602,
+          "pop": 1.78
+        },
+        {
+          "month": 202603,
+          "pop": 2.02
+        },
+        {
+          "month": 202604,
+          "pop": 2.3
+        },
+        {
+          "month": 202605,
+          "pop": 2.92
+        },
+        {
+          "month": 202606,
+          "pop": 3.08
+        }
+      ],
+      "category": "Browsers"
+    },
+    {
+      "package": "zed",
+      "slope": 0.3539,
+      "r_squared": 0.8973,
+      "first_pop": 8.33,
+      "last_pop": 10.67,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 8.33
+        },
+        {
+          "month": 202601,
+          "pop": 8.86
+        },
+        {
+          "month": 202602,
+          "pop": 9.14
+        },
+        {
+          "month": 202603,
+          "pop": 8.98
+        },
+        {
+          "month": 202604,
+          "pop": 9.37
+        },
+        {
+          "month": 202605,
+          "pop": 10.19
+        },
+        {
+          "month": 202606,
+          "pop": 10.67
+        }
+      ],
+      "category": "Editors"
+    },
+    {
+      "package": "telegram-desktop",
+      "slope": 0.3343,
+      "r_squared": 0.5508,
+      "first_pop": 20.35,
+      "last_pop": 22.24,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 20.35
+        },
+        {
+          "month": 202601,
+          "pop": 19.32
+        },
+        {
+          "month": 202602,
+          "pop": 20.41
+        },
+        {
+          "month": 202603,
+          "pop": 19.76
+        },
+        {
+          "month": 202604,
+          "pop": 20.2
+        },
+        {
+          "month": 202605,
+          "pop": 21.27
+        },
+        {
+          "month": 202606,
+          "pop": 22.24
+        }
+      ],
+      "category": "Instant Messaging Clients"
+    },
+    {
+      "package": "go",
+      "slope": 0.3,
+      "r_squared": 0.3741,
+      "first_pop": 57.33,
+      "last_pop": 60.65,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 57.33
+        },
+        {
+          "month": 202601,
+          "pop": 58.84
+        },
+        {
+          "month": 202602,
+          "pop": 58.54
+        },
+        {
+          "month": 202603,
+          "pop": 58.04
+        },
+        {
+          "month": 202604,
+          "pop": 57.86
+        },
+        {
+          "month": 202605,
+          "pop": 58.4
+        },
+        {
+          "month": 202606,
+          "pop": 60.65
+        }
+      ],
+      "category": "System Languages"
+    },
+    {
+      "package": "torbrowser-launcher",
+      "slope": 0.2818,
+      "r_squared": 0.6493,
+      "first_pop": 13.78,
+      "last_pop": 15.4,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 13.78
+        },
+        {
+          "month": 202601,
+          "pop": 13.64
+        },
+        {
+          "month": 202602,
+          "pop": 13.71
+        },
+        {
+          "month": 202603,
+          "pop": 13.64
+        },
+        {
+          "month": 202604,
+          "pop": 13.82
+        },
+        {
+          "month": 202605,
+          "pop": 15.1
+        },
+        {
+          "month": 202606,
+          "pop": 15.4
+        }
+      ],
+      "category": "Browsers"
+    },
+    {
+      "package": "vala",
+      "slope": 0.2654,
+      "r_squared": 0.7443,
+      "first_pop": 22.95,
+      "last_pop": 24.56,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 22.95
+        },
+        {
+          "month": 202601,
+          "pop": 23.13
+        },
+        {
+          "month": 202602,
+          "pop": 24.11
+        },
+        {
+          "month": 202603,
+          "pop": 24.29
+        },
+        {
+          "month": 202604,
+          "pop": 24.59
+        },
+        {
+          "month": 202605,
+          "pop": 24.19
+        },
+        {
+          "month": 202606,
+          "pop": 24.56
+        }
+      ],
+      "category": "System Languages"
+    },
+    {
+      "package": "signal-desktop",
+      "slope": 0.25,
+      "r_squared": 0.8791,
+      "first_pop": 17.64,
+      "last_pop": 19.26,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 17.64
+        },
+        {
+          "month": 202601,
+          "pop": 17.75
+        },
+        {
+          "month": 202602,
+          "pop": 18.52
+        },
+        {
+          "month": 202603,
+          "pop": 18.32
+        },
+        {
+          "month": 202604,
+          "pop": 18.4
+        },
+        {
+          "month": 202605,
+          "pop": 18.88
+        },
+        {
+          "month": 202606,
+          "pop": 19.26
+        }
+      ],
+      "category": "Instant Messaging Clients"
+    },
+    {
+      "package": "element-desktop",
+      "slope": 0.2454,
+      "r_squared": 0.9263,
+      "first_pop": 8.3,
+      "last_pop": 9.71,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 8.3
+        },
+        {
+          "month": 202601,
+          "pop": 8.25
+        },
+        {
+          "month": 202602,
+          "pop": 8.82
+        },
+        {
+          "month": 202603,
+          "pop": 9.22
+        },
+        {
+          "month": 202604,
+          "pop": 9.2
+        },
+        {
+          "month": 202605,
+          "pop": 9.38
+        },
+        {
+          "month": 202606,
+          "pop": 9.71
+        }
+      ],
+      "category": "Instant Messaging Clients"
+    },
+    {
+      "package": "code",
+      "slope": 0.22,
+      "r_squared": 0.8335,
+      "first_pop": 14.15,
+      "last_pop": 15.56,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 14.15
+        },
+        {
+          "month": 202601,
+          "pop": 14.15
+        },
+        {
+          "month": 202602,
+          "pop": 14.25
+        },
+        {
+          "month": 202603,
+          "pop": 14.34
+        },
+        {
+          "month": 202604,
+          "pop": 14.6
+        },
+        {
+          "month": 202605,
+          "pop": 14.94
+        },
+        {
+          "month": 202606,
+          "pop": 15.56
+        }
+      ],
+      "category": "Editors"
+    },
+    {
+      "package": "konversation",
+      "slope": 0.2196,
+      "r_squared": 0.7065,
+      "first_pop": 10.53,
+      "last_pop": 11.55,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 10.53
+        },
+        {
+          "month": 202601,
+          "pop": 10.05
+        },
+        {
+          "month": 202602,
+          "pop": 10.97
+        },
+        {
+          "month": 202603,
+          "pop": 11.27
+        },
+        {
+          "month": 202604,
+          "pop": 11.58
+        },
+        {
+          "month": 202605,
+          "pop": 11.29
+        },
+        {
+          "month": 202606,
+          "pop": 11.55
+        }
+      ],
+      "category": "Instant Messaging Clients"
+    },
+    {
+      "package": "zig",
+      "slope": 0.215,
+      "r_squared": 0.8878,
+      "first_pop": 6.37,
+      "last_pop": 7.96,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 6.37
+        },
+        {
+          "month": 202601,
+          "pop": 6.97
+        },
+        {
+          "month": 202602,
+          "pop": 6.98
+        },
+        {
+          "month": 202603,
+          "pop": 6.98
+        },
+        {
+          "month": 202604,
+          "pop": 7.29
+        },
+        {
+          "month": 202605,
+          "pop": 7.44
+        },
+        {
+          "month": 202606,
+          "pop": 7.96
+        }
+      ],
+      "category": "System Languages"
+    },
+    {
+      "package": "nautilus",
+      "slope": 0.2032,
+      "r_squared": 0.4697,
+      "first_pop": 26.61,
+      "last_pop": 27.44,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 26.61
+        },
+        {
+          "month": 202601,
+          "pop": 25.33
+        },
+        {
+          "month": 202602,
+          "pop": 26.59
+        },
+        {
+          "month": 202603,
+          "pop": 26.34
+        },
+        {
+          "month": 202604,
+          "pop": 26.77
+        },
+        {
+          "month": 202605,
+          "pop": 26.84
+        },
+        {
+          "month": 202606,
+          "pop": 27.44
+        }
+      ],
+      "category": "File Managers"
+    },
+    {
+      "package": "deltachat-desktop",
+      "slope": 0.1711,
+      "r_squared": 0.7171,
+      "first_pop": 0.31,
+      "last_pop": 1.47,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.31
+        },
+        {
+          "month": 202601,
+          "pop": 0.41
+        },
+        {
+          "month": 202602,
+          "pop": 0.46
+        },
+        {
+          "month": 202603,
+          "pop": 0.48
+        },
+        {
+          "month": 202604,
+          "pop": 0.43
+        },
+        {
+          "month": 202605,
+          "pop": 1.08
+        },
+        {
+          "month": 202606,
+          "pop": 1.47
+        }
+      ],
+      "category": "Instant Messaging Clients"
+    },
+    {
+      "package": "labwc",
+      "slope": 0.13,
+      "r_squared": 0.8726,
+      "first_pop": 1.83,
+      "last_pop": 2.63,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.83
+        },
+        {
+          "month": 202601,
+          "pop": 1.95
+        },
+        {
+          "month": 202602,
+          "pop": 2.36
+        },
+        {
+          "month": 202603,
+          "pop": 2.42
+        },
+        {
+          "month": 202604,
+          "pop": 2.44
+        },
+        {
+          "month": 202605,
+          "pop": 2.53
+        },
+        {
+          "month": 202606,
+          "pop": 2.63
+        }
+      ],
+      "category": "Window Managers"
+    },
+    {
+      "package": "yakuake",
+      "slope": 0.1225,
+      "r_squared": 0.462,
+      "first_pop": 14.72,
+      "last_pop": 15.12,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 14.72
+        },
+        {
+          "month": 202601,
+          "pop": 13.91
+        },
+        {
+          "month": 202602,
+          "pop": 14.77
+        },
+        {
+          "month": 202603,
+          "pop": 14.79
+        },
+        {
+          "month": 202604,
+          "pop": 14.88
+        },
+        {
+          "month": 202605,
+          "pop": 14.97
+        },
+        {
+          "month": 202606,
+          "pop": 15.12
+        }
+      ],
+      "category": "Terminal Emulators"
+    },
+    {
+      "package": "google-chrome",
+      "slope": 0.1207,
+      "r_squared": 0.5926,
+      "first_pop": 16.52,
+      "last_pop": 17.21,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 16.52
+        },
+        {
+          "month": 202601,
+          "pop": 16.61
+        },
+        {
+          "month": 202602,
+          "pop": 16.19
+        },
+        {
+          "month": 202603,
+          "pop": 16.73
+        },
+        {
+          "month": 202604,
+          "pop": 17.04
+        },
+        {
+          "month": 202605,
+          "pop": 16.84
+        },
+        {
+          "month": 202606,
+          "pop": 17.21
+        }
+      ],
+      "category": "Browsers"
+    },
+    {
+      "package": "vivaldi",
+      "slope": 0.0832,
+      "r_squared": 0.6922,
+      "first_pop": 6.95,
+      "last_pop": 7.62,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 6.95
+        },
+        {
+          "month": 202601,
+          "pop": 7.1
+        },
+        {
+          "month": 202602,
+          "pop": 7.42
+        },
+        {
+          "month": 202603,
+          "pop": 7.33
+        },
+        {
+          "month": 202604,
+          "pop": 7.3
+        },
+        {
+          "month": 202605,
+          "pop": 7.32
+        },
+        {
+          "month": 202606,
+          "pop": 7.62
+        }
+      ],
+      "category": "Browsers"
+    },
+    {
+      "package": "cosmic-session",
+      "slope": 0.0732,
+      "r_squared": 0.4282,
+      "first_pop": 1.93,
+      "last_pop": 2.49,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.93
+        },
+        {
+          "month": 202601,
+          "pop": 2.27
+        },
+        {
+          "month": 202602,
+          "pop": 2.54
+        },
+        {
+          "month": 202603,
+          "pop": 2.58
+        },
+        {
+          "month": 202604,
+          "pop": 2.63
+        },
+        {
+          "month": 202605,
+          "pop": 2.41
+        },
+        {
+          "month": 202606,
+          "pop": 2.49
+        }
+      ],
+      "category": "Desktop Environments"
+    },
+    {
+      "package": "nheko",
+      "slope": 0.0575,
+      "r_squared": 0.6256,
+      "first_pop": 1.94,
+      "last_pop": 2.14,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.94
+        },
+        {
+          "month": 202601,
+          "pop": 1.91
+        },
+        {
+          "month": 202602,
+          "pop": 1.81
+        },
+        {
+          "month": 202603,
+          "pop": 2.02
+        },
+        {
+          "month": 202604,
+          "pop": 2.2
+        },
+        {
+          "month": 202605,
+          "pop": 2.22
+        },
+        {
+          "month": 202606,
+          "pop": 2.14
+        }
+      ],
+      "category": "Instant Messaging Clients"
+    },
+    {
+      "package": "bash",
+      "slope": 0.0514,
+      "r_squared": 0.375,
+      "first_pop": 99.52,
+      "last_pop": 100,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 99.52
+        },
+        {
+          "month": 202601,
+          "pop": 100
+        },
+        {
+          "month": 202602,
+          "pop": 100
+        },
+        {
+          "month": 202603,
+          "pop": 100
+        },
+        {
+          "month": 202604,
+          "pop": 100
+        },
+        {
+          "month": 202605,
+          "pop": 100
+        },
+        {
+          "month": 202606,
+          "pop": 100
+        }
+      ],
+      "category": "Shells"
+    },
+    {
+      "package": "chatty",
+      "slope": 0.0393,
+      "r_squared": 0.9161,
+      "first_pop": 0.81,
+      "last_pop": 1.03,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.81
+        },
+        {
+          "month": 202601,
+          "pop": 0.78
+        },
+        {
+          "month": 202602,
+          "pop": 0.83
+        },
+        {
+          "month": 202603,
+          "pop": 0.87
+        },
+        {
+          "month": 202604,
+          "pop": 0.93
+        },
+        {
+          "month": 202605,
+          "pop": 0.95
+        },
+        {
+          "month": 202606,
+          "pop": 1.03
+        }
+      ],
+      "category": "Instant Messaging Clients"
+    },
+    {
+      "package": "gajim",
+      "slope": 0.0293,
+      "r_squared": 0.397,
+      "first_pop": 2.06,
+      "last_pop": 2.1,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 2.06
+        },
+        {
+          "month": 202601,
+          "pop": 2.01
+        },
+        {
+          "month": 202602,
+          "pop": 1.97
+        },
+        {
+          "month": 202603,
+          "pop": 2.11
+        },
+        {
+          "month": 202604,
+          "pop": 2.23
+        },
+        {
+          "month": 202605,
+          "pop": 2.23
+        },
+        {
+          "month": 202606,
+          "pop": 2.1
+        }
+      ],
+      "category": "Instant Messaging Clients"
+    }
+  ],
+  "Browsers": [
+    {
+      "package": "firefox",
+      "slope": 1.5736,
+      "r_squared": 0.8739,
+      "first_pop": 62.57,
+      "last_pop": 71.36,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 62.57
+        },
+        {
+          "month": 202601,
+          "pop": 60.57
+        },
+        {
+          "month": 202602,
+          "pop": 65.54
+        },
+        {
+          "month": 202603,
+          "pop": 65.74
+        },
+        {
+          "month": 202604,
+          "pop": 66.35
+        },
+        {
+          "month": 202605,
+          "pop": 69.01
+        },
+        {
+          "month": 202606,
+          "pop": 71.36
+        }
+      ]
+    },
+    {
+      "package": "zen-browser-bin",
+      "slope": 0.5679,
+      "r_squared": 0.9101,
+      "first_pop": 5.92,
+      "last_pop": 9.49,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 5.92
+        },
+        {
+          "month": 202601,
+          "pop": 6.58
+        },
+        {
+          "month": 202602,
+          "pop": 8.06
+        },
+        {
+          "month": 202603,
+          "pop": 8.34
+        },
+        {
+          "month": 202604,
+          "pop": 8.73
+        },
+        {
+          "month": 202605,
+          "pop": 8.84
+        },
+        {
+          "month": 202606,
+          "pop": 9.49
+        }
+      ]
+    },
+    {
+      "package": "brave-bin",
+      "slope": 0.445,
+      "r_squared": 0.8509,
+      "first_pop": 11.64,
+      "last_pop": 14.23,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 11.64
+        },
+        {
+          "month": 202601,
+          "pop": 11.89
+        },
+        {
+          "month": 202602,
+          "pop": 13.15
+        },
+        {
+          "month": 202603,
+          "pop": 13.7
+        },
+        {
+          "month": 202604,
+          "pop": 14.04
+        },
+        {
+          "month": 202605,
+          "pop": 13.79
+        },
+        {
+          "month": 202606,
+          "pop": 14.23
+        }
+      ]
+    },
+    {
+      "package": "helium-browser-bin",
+      "slope": 0.3718,
+      "r_squared": 0.9862,
+      "first_pop": 0.91,
+      "last_pop": 3.08,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.91
+        },
+        {
+          "month": 202601,
+          "pop": 1.23
+        },
+        {
+          "month": 202602,
+          "pop": 1.78
+        },
+        {
+          "month": 202603,
+          "pop": 2.02
+        },
+        {
+          "month": 202604,
+          "pop": 2.3
+        },
+        {
+          "month": 202605,
+          "pop": 2.92
+        },
+        {
+          "month": 202606,
+          "pop": 3.08
+        }
+      ]
+    },
+    {
+      "package": "torbrowser-launcher",
+      "slope": 0.2818,
+      "r_squared": 0.6493,
+      "first_pop": 13.78,
+      "last_pop": 15.4,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 13.78
+        },
+        {
+          "month": 202601,
+          "pop": 13.64
+        },
+        {
+          "month": 202602,
+          "pop": 13.71
+        },
+        {
+          "month": 202603,
+          "pop": 13.64
+        },
+        {
+          "month": 202604,
+          "pop": 13.82
+        },
+        {
+          "month": 202605,
+          "pop": 15.1
+        },
+        {
+          "month": 202606,
+          "pop": 15.4
+        }
+      ]
+    },
+    {
+      "package": "google-chrome",
+      "slope": 0.1207,
+      "r_squared": 0.5926,
+      "first_pop": 16.52,
+      "last_pop": 17.21,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 16.52
+        },
+        {
+          "month": 202601,
+          "pop": 16.61
+        },
+        {
+          "month": 202602,
+          "pop": 16.19
+        },
+        {
+          "month": 202603,
+          "pop": 16.73
+        },
+        {
+          "month": 202604,
+          "pop": 17.04
+        },
+        {
+          "month": 202605,
+          "pop": 16.84
+        },
+        {
+          "month": 202606,
+          "pop": 17.21
+        }
+      ]
+    },
+    {
+      "package": "vivaldi",
+      "slope": 0.0832,
+      "r_squared": 0.6922,
+      "first_pop": 6.95,
+      "last_pop": 7.62,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 6.95
+        },
+        {
+          "month": 202601,
+          "pop": 7.1
+        },
+        {
+          "month": 202602,
+          "pop": 7.42
+        },
+        {
+          "month": 202603,
+          "pop": 7.33
+        },
+        {
+          "month": 202604,
+          "pop": 7.3
+        },
+        {
+          "month": 202605,
+          "pop": 7.32
+        },
+        {
+          "month": 202606,
+          "pop": 7.62
+        }
+      ]
+    },
+    {
+      "package": "angelfish",
+      "slope": -0.0039,
+      "r_squared": 0.0101,
+      "first_pop": 6.17,
+      "last_pop": 6.26,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 6.17
+        },
+        {
+          "month": 202601,
+          "pop": 6.14
+        },
+        {
+          "month": 202602,
+          "pop": 6.24
+        },
+        {
+          "month": 202603,
+          "pop": 6.11
+        },
+        {
+          "month": 202604,
+          "pop": 6.12
+        },
+        {
+          "month": 202605,
+          "pop": 6.01
+        },
+        {
+          "month": 202606,
+          "pop": 6.26
+        }
+      ]
+    },
+    {
+      "package": "eolie",
+      "slope": -0.0086,
+      "r_squared": 0.4966,
+      "first_pop": 0.25,
+      "last_pop": 0.17,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.25
+        },
+        {
+          "month": 202601,
+          "pop": 0.19
+        },
+        {
+          "month": 202602,
+          "pop": 0.18
+        },
+        {
+          "month": 202603,
+          "pop": 0.19
+        },
+        {
+          "month": 202604,
+          "pop": 0.18
+        },
+        {
+          "month": 202605,
+          "pop": 0.19
+        },
+        {
+          "month": 202606,
+          "pop": 0.17
+        }
+      ]
+    },
+    {
+      "package": "vimb",
+      "slope": -0.0189,
+      "r_squared": 0.4572,
+      "first_pop": 0.56,
+      "last_pop": 0.52,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.56
+        },
+        {
+          "month": 202601,
+          "pop": 0.65
+        },
+        {
+          "month": 202602,
+          "pop": 0.54
+        },
+        {
+          "month": 202603,
+          "pop": 0.51
+        },
+        {
+          "month": 202604,
+          "pop": 0.47
+        },
+        {
+          "month": 202605,
+          "pop": 0.48
+        },
+        {
+          "month": 202606,
+          "pop": 0.52
+        }
+      ]
+    },
+    {
+      "package": "nyxt",
+      "slope": -0.0229,
+      "r_squared": 0.7642,
+      "first_pop": 1.26,
+      "last_pop": 1.15,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.26
+        },
+        {
+          "month": 202601,
+          "pop": 1.26
+        },
+        {
+          "month": 202602,
+          "pop": 1.23
+        },
+        {
+          "month": 202603,
+          "pop": 1.19
+        },
+        {
+          "month": 202604,
+          "pop": 1.22
+        },
+        {
+          "month": 202605,
+          "pop": 1.11
+        },
+        {
+          "month": 202606,
+          "pop": 1.15
+        }
+      ]
+    },
+    {
+      "package": "firefox-developer-edition",
+      "slope": -0.0243,
+      "r_squared": 0.3775,
+      "first_pop": 4.74,
+      "last_pop": 4.72,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 4.74
+        },
+        {
+          "month": 202601,
+          "pop": 4.85
+        },
+        {
+          "month": 202602,
+          "pop": 4.77
+        },
+        {
+          "month": 202603,
+          "pop": 4.65
+        },
+        {
+          "month": 202604,
+          "pop": 4.67
+        },
+        {
+          "month": 202605,
+          "pop": 4.59
+        },
+        {
+          "month": 202606,
+          "pop": 4.72
+        }
+      ]
+    },
+    {
+      "package": "konqueror",
+      "slope": -0.0368,
+      "r_squared": 0.1379,
+      "first_pop": 9.44,
+      "last_pop": 9.31,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.44
+        },
+        {
+          "month": 202601,
+          "pop": 9.09
+        },
+        {
+          "month": 202602,
+          "pop": 9.22
+        },
+        {
+          "month": 202603,
+          "pop": 8.89
+        },
+        {
+          "month": 202604,
+          "pop": 8.98
+        },
+        {
+          "month": 202605,
+          "pop": 8.89
+        },
+        {
+          "month": 202606,
+          "pop": 9.31
+        }
+      ]
+    },
+    {
+      "package": "opera",
+      "slope": -0.0436,
+      "r_squared": 0.4835,
+      "first_pop": 2.76,
+      "last_pop": 2.48,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 2.76
+        },
+        {
+          "month": 202601,
+          "pop": 2.47
+        },
+        {
+          "month": 202602,
+          "pop": 2.49
+        },
+        {
+          "month": 202603,
+          "pop": 2.45
+        },
+        {
+          "month": 202604,
+          "pop": 2.41
+        },
+        {
+          "month": 202605,
+          "pop": 2.32
+        },
+        {
+          "month": 202606,
+          "pop": 2.48
+        }
+      ]
+    },
+    {
+      "package": "dillo",
+      "slope": -0.0589,
+      "r_squared": 0.5883,
+      "first_pop": 2,
+      "last_pop": 1.72,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 2
+        },
+        {
+          "month": 202601,
+          "pop": 1.86
+        },
+        {
+          "month": 202602,
+          "pop": 1.75
+        },
+        {
+          "month": 202603,
+          "pop": 1.6
+        },
+        {
+          "month": 202604,
+          "pop": 1.58
+        },
+        {
+          "month": 202605,
+          "pop": 1.54
+        },
+        {
+          "month": 202606,
+          "pop": 1.72
+        }
+      ]
+    },
+    {
+      "package": "qutebrowser",
+      "slope": -0.0596,
+      "r_squared": 0.9008,
+      "first_pop": 5.19,
+      "last_pop": 4.81,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 5.19
+        },
+        {
+          "month": 202601,
+          "pop": 5.06
+        },
+        {
+          "month": 202602,
+          "pop": 5
+        },
+        {
+          "month": 202603,
+          "pop": 4.98
+        },
+        {
+          "month": 202604,
+          "pop": 4.83
+        },
+        {
+          "month": 202605,
+          "pop": 4.88
+        },
+        {
+          "month": 202606,
+          "pop": 4.81
+        }
+      ]
+    },
+    {
+      "package": "netsurf",
+      "slope": -0.0789,
+      "r_squared": 0.8363,
+      "first_pop": 1.93,
+      "last_pop": 1.46,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.93
+        },
+        {
+          "month": 202601,
+          "pop": 1.82
+        },
+        {
+          "month": 202602,
+          "pop": 1.57
+        },
+        {
+          "month": 202603,
+          "pop": 1.56
+        },
+        {
+          "month": 202604,
+          "pop": 1.51
+        },
+        {
+          "month": 202605,
+          "pop": 1.45
+        },
+        {
+          "month": 202606,
+          "pop": 1.46
+        }
+      ]
+    },
+    {
+      "package": "falkon",
+      "slope": -0.1371,
+      "r_squared": 0.6813,
+      "first_pop": 10.38,
+      "last_pop": 9.68,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 10.38
+        },
+        {
+          "month": 202601,
+          "pop": 9.92
+        },
+        {
+          "month": 202602,
+          "pop": 10.19
+        },
+        {
+          "month": 202603,
+          "pop": 9.71
+        },
+        {
+          "month": 202604,
+          "pop": 9.51
+        },
+        {
+          "month": 202605,
+          "pop": 9.39
+        },
+        {
+          "month": 202606,
+          "pop": 9.68
+        }
+      ]
+    },
+    {
+      "package": "epiphany",
+      "slope": -0.1396,
+      "r_squared": 0.5934,
+      "first_pop": 12.95,
+      "last_pop": 12.03,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 12.95
+        },
+        {
+          "month": 202601,
+          "pop": 12.15
+        },
+        {
+          "month": 202602,
+          "pop": 12.55
+        },
+        {
+          "month": 202603,
+          "pop": 11.99
+        },
+        {
+          "month": 202604,
+          "pop": 12.02
+        },
+        {
+          "month": 202605,
+          "pop": 11.84
+        },
+        {
+          "month": 202606,
+          "pop": 12.03
+        }
+      ]
+    },
+    {
+      "package": "chromium",
+      "slope": -0.2218,
+      "r_squared": 0.1378,
+      "first_pop": 40.36,
+      "last_pop": 39.47,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 40.36
+        },
+        {
+          "month": 202601,
+          "pop": 39.07
+        },
+        {
+          "month": 202602,
+          "pop": 37.95
+        },
+        {
+          "month": 202603,
+          "pop": 36.99
+        },
+        {
+          "month": 202604,
+          "pop": 36.99
+        },
+        {
+          "month": 202605,
+          "pop": 37.78
+        },
+        {
+          "month": 202606,
+          "pop": 39.47
+        }
+      ]
+    },
+    {
+      "package": "links",
+      "slope": -0.2739,
+      "r_squared": 0.8649,
+      "first_pop": 8.49,
+      "last_pop": 7.12,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 8.49
+        },
+        {
+          "month": 202601,
+          "pop": 8.68
+        },
+        {
+          "month": 202602,
+          "pop": 7.77
+        },
+        {
+          "month": 202603,
+          "pop": 7.57
+        },
+        {
+          "month": 202604,
+          "pop": 7.55
+        },
+        {
+          "month": 202605,
+          "pop": 7.01
+        },
+        {
+          "month": 202606,
+          "pop": 7.12
+        }
+      ]
+    },
+    {
+      "package": "lynx",
+      "slope": -0.3225,
+      "r_squared": 0.9056,
+      "first_pop": 21.1,
+      "last_pop": 19.33,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 21.1
+        },
+        {
+          "month": 202601,
+          "pop": 20.71
+        },
+        {
+          "month": 202602,
+          "pop": 20.17
+        },
+        {
+          "month": 202603,
+          "pop": 20.15
+        },
+        {
+          "month": 202604,
+          "pop": 19.87
+        },
+        {
+          "month": 202605,
+          "pop": 19
+        },
+        {
+          "month": 202606,
+          "pop": 19.33
+        }
+      ]
+    },
+    {
+      "package": "elinks",
+      "slope": -0.3261,
+      "r_squared": 0.8175,
+      "first_pop": 8.58,
+      "last_pop": 7.03,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 8.58
+        },
+        {
+          "month": 202601,
+          "pop": 8.36
+        },
+        {
+          "month": 202602,
+          "pop": 7.61
+        },
+        {
+          "month": 202603,
+          "pop": 7.22
+        },
+        {
+          "month": 202604,
+          "pop": 6.79
+        },
+        {
+          "month": 202605,
+          "pop": 6.53
+        },
+        {
+          "month": 202606,
+          "pop": 7.03
+        }
+      ]
+    },
+    {
+      "package": "w3m",
+      "slope": -0.3261,
+      "r_squared": 0.6781,
+      "first_pop": 20.44,
+      "last_pop": 19.13,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 20.44
+        },
+        {
+          "month": 202601,
+          "pop": 20.51
+        },
+        {
+          "month": 202602,
+          "pop": 19.37
+        },
+        {
+          "month": 202603,
+          "pop": 19.04
+        },
+        {
+          "month": 202604,
+          "pop": 18.53
+        },
+        {
+          "month": 202605,
+          "pop": 18.33
+        },
+        {
+          "month": 202606,
+          "pop": 19.13
+        }
+      ]
+    }
+  ],
+  "Desktop Environments": [
+    {
+      "package": "plasma-workspace",
+      "slope": 0.9475,
+      "r_squared": 0.9225,
+      "first_pop": 38.49,
+      "last_pop": 43.81,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 38.49
+        },
+        {
+          "month": 202601,
+          "pop": 38.36
+        },
+        {
+          "month": 202602,
+          "pop": 41.12
+        },
+        {
+          "month": 202603,
+          "pop": 41
+        },
+        {
+          "month": 202604,
+          "pop": 41.59
+        },
+        {
+          "month": 202605,
+          "pop": 43.41
+        },
+        {
+          "month": 202606,
+          "pop": 43.81
+        }
+      ]
+    },
+    {
+      "package": "cosmic-session",
+      "slope": 0.0732,
+      "r_squared": 0.4282,
+      "first_pop": 1.93,
+      "last_pop": 2.49,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.93
+        },
+        {
+          "month": 202601,
+          "pop": 2.27
+        },
+        {
+          "month": 202602,
+          "pop": 2.54
+        },
+        {
+          "month": 202603,
+          "pop": 2.58
+        },
+        {
+          "month": 202604,
+          "pop": 2.63
+        },
+        {
+          "month": 202605,
+          "pop": 2.41
+        },
+        {
+          "month": 202606,
+          "pop": 2.49
+        }
+      ]
+    },
+    {
+      "package": "sugar",
+      "slope": -0.0032,
+      "r_squared": 0.0734,
+      "first_pop": 0.17,
+      "last_pop": 0.15,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.17
+        },
+        {
+          "month": 202601,
+          "pop": 0.16
+        },
+        {
+          "month": 202602,
+          "pop": 0.2
+        },
+        {
+          "month": 202603,
+          "pop": 0.18
+        },
+        {
+          "month": 202604,
+          "pop": 0.21
+        },
+        {
+          "month": 202605,
+          "pop": 0.14
+        },
+        {
+          "month": 202606,
+          "pop": 0.15
+        }
+      ]
+    },
+    {
+      "package": "cutefish-core",
+      "slope": -0.0089,
+      "r_squared": 0.3519,
+      "first_pop": 0.1,
+      "last_pop": 0.03,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.1
+        },
+        {
+          "month": 202601,
+          "pop": 0.05
+        },
+        {
+          "month": 202602,
+          "pop": 0.1
+        },
+        {
+          "month": 202603,
+          "pop": 0.11
+        },
+        {
+          "month": 202604,
+          "pop": 0.08
+        },
+        {
+          "month": 202605,
+          "pop": 0.04
+        },
+        {
+          "month": 202606,
+          "pop": 0.03
+        }
+      ]
+    },
+    {
+      "package": "deepin-session",
+      "slope": -0.0093,
+      "r_squared": 0.3581,
+      "first_pop": 0.05,
+      "last_pop": 0.04,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.05
+        },
+        {
+          "month": 202601,
+          "pop": 0.13
+        },
+        {
+          "month": 202602,
+          "pop": 0.08
+        },
+        {
+          "month": 202603,
+          "pop": 0.06
+        },
+        {
+          "month": 202604,
+          "pop": 0.05
+        },
+        {
+          "month": 202605,
+          "pop": 0.03
+        },
+        {
+          "month": 202606,
+          "pop": 0.04
+        }
+      ]
+    },
+    {
+      "package": "ukui-session-manager",
+      "slope": -0.0129,
+      "r_squared": 0.9382,
+      "first_pop": 0.09,
+      "last_pop": 0.02,
+      "points": 6,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.09
+        },
+        {
+          "month": 202601,
+          "pop": 0.07
+        },
+        {
+          "month": 202602,
+          "pop": 0.07
+        },
+        {
+          "month": 202603,
+          "pop": 0.06
+        },
+        {
+          "month": 202604,
+          "pop": 0.04
+        },
+        {
+          "month": 202605,
+          "pop": 0.02
+        }
+      ]
+    },
+    {
+      "package": "budgie-desktop",
+      "slope": -0.0164,
+      "r_squared": 0.4514,
+      "first_pop": 0.48,
+      "last_pop": 0.44,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.48
+        },
+        {
+          "month": 202601,
+          "pop": 0.53
+        },
+        {
+          "month": 202602,
+          "pop": 0.57
+        },
+        {
+          "month": 202603,
+          "pop": 0.49
+        },
+        {
+          "month": 202604,
+          "pop": 0.45
+        },
+        {
+          "month": 202605,
+          "pop": 0.42
+        },
+        {
+          "month": 202606,
+          "pop": 0.44
+        }
+      ]
+    },
+    {
+      "package": "enlightenment",
+      "slope": -0.0325,
+      "r_squared": 0.7685,
+      "first_pop": 1.06,
+      "last_pop": 0.89,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.06
+        },
+        {
+          "month": 202601,
+          "pop": 1.04
+        },
+        {
+          "month": 202602,
+          "pop": 0.93
+        },
+        {
+          "month": 202603,
+          "pop": 0.89
+        },
+        {
+          "month": 202604,
+          "pop": 0.91
+        },
+        {
+          "month": 202605,
+          "pop": 0.85
+        },
+        {
+          "month": 202606,
+          "pop": 0.89
+        }
+      ]
+    },
+    {
+      "package": "cinnamon",
+      "slope": -0.0739,
+      "r_squared": 0.3609,
+      "first_pop": 3.12,
+      "last_pop": 2.73,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 3.12
+        },
+        {
+          "month": 202601,
+          "pop": 2.69
+        },
+        {
+          "month": 202602,
+          "pop": 2.55
+        },
+        {
+          "month": 202603,
+          "pop": 2.5
+        },
+        {
+          "month": 202604,
+          "pop": 2.45
+        },
+        {
+          "month": 202605,
+          "pop": 2.29
+        },
+        {
+          "month": 202606,
+          "pop": 2.73
+        }
+      ]
+    },
+    {
+      "package": "mate-session-manager",
+      "slope": -0.0796,
+      "r_squared": 0.885,
+      "first_pop": 1.63,
+      "last_pop": 1.16,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.63
+        },
+        {
+          "month": 202601,
+          "pop": 1.46
+        },
+        {
+          "month": 202602,
+          "pop": 1.37
+        },
+        {
+          "month": 202603,
+          "pop": 1.36
+        },
+        {
+          "month": 202604,
+          "pop": 1.31
+        },
+        {
+          "month": 202605,
+          "pop": 1.08
+        },
+        {
+          "month": 202606,
+          "pop": 1.16
+        }
+      ]
+    },
+    {
+      "package": "lxqt-session",
+      "slope": -0.08,
+      "r_squared": 0.8026,
+      "first_pop": 2.42,
+      "last_pop": 2,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 2.42
+        },
+        {
+          "month": 202601,
+          "pop": 2.4
+        },
+        {
+          "month": 202602,
+          "pop": 2.14
+        },
+        {
+          "month": 202603,
+          "pop": 2.02
+        },
+        {
+          "month": 202604,
+          "pop": 2.02
+        },
+        {
+          "month": 202605,
+          "pop": 1.97
+        },
+        {
+          "month": 202606,
+          "pop": 2
+        }
+      ]
+    },
+    {
+      "package": "lxde-common",
+      "slope": -0.0968,
+      "r_squared": 0.7902,
+      "first_pop": 2.21,
+      "last_pop": 1.65,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 2.21
+        },
+        {
+          "month": 202601,
+          "pop": 1.92
+        },
+        {
+          "month": 202602,
+          "pop": 1.88
+        },
+        {
+          "month": 202603,
+          "pop": 1.69
+        },
+        {
+          "month": 202604,
+          "pop": 1.57
+        },
+        {
+          "month": 202605,
+          "pop": 1.56
+        },
+        {
+          "month": 202606,
+          "pop": 1.65
+        }
+      ]
+    },
+    {
+      "package": "xfce4-session",
+      "slope": -0.1782,
+      "r_squared": 0.7864,
+      "first_pop": 10.72,
+      "last_pop": 9.48,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 10.72
+        },
+        {
+          "month": 202601,
+          "pop": 9.98
+        },
+        {
+          "month": 202602,
+          "pop": 9.93
+        },
+        {
+          "month": 202603,
+          "pop": 10.06
+        },
+        {
+          "month": 202604,
+          "pop": 9.8
+        },
+        {
+          "month": 202605,
+          "pop": 9.41
+        },
+        {
+          "month": 202606,
+          "pop": 9.48
+        }
+      ]
+    },
+    {
+      "package": "gnome-session",
+      "slope": -0.2704,
+      "r_squared": 0.5983,
+      "first_pop": 19.22,
+      "last_pop": 17.32,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 19.22
+        },
+        {
+          "month": 202601,
+          "pop": 17.52
+        },
+        {
+          "month": 202602,
+          "pop": 18.05
+        },
+        {
+          "month": 202603,
+          "pop": 17.49
+        },
+        {
+          "month": 202604,
+          "pop": 17.1
+        },
+        {
+          "month": 202605,
+          "pop": 17.06
+        },
+        {
+          "month": 202606,
+          "pop": 17.32
+        }
+      ]
+    }
+  ],
+  "Editors": [
+    {
+      "package": "vim",
+      "slope": 1.5029,
+      "r_squared": 0.8074,
+      "first_pop": 60.39,
+      "last_pop": 69.74,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 60.39
+        },
+        {
+          "month": 202601,
+          "pop": 61.54
+        },
+        {
+          "month": 202602,
+          "pop": 67.06
+        },
+        {
+          "month": 202603,
+          "pop": 67.83
+        },
+        {
+          "month": 202604,
+          "pop": 68.11
+        },
+        {
+          "month": 202605,
+          "pop": 68.03
+        },
+        {
+          "month": 202606,
+          "pop": 69.74
+        }
+      ]
+    },
+    {
+      "package": "neovim",
+      "slope": 1.3043,
+      "r_squared": 0.9782,
+      "first_pop": 37.39,
+      "last_pop": 45.42,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 37.39
+        },
+        {
+          "month": 202601,
+          "pop": 39.3
+        },
+        {
+          "month": 202602,
+          "pop": 41.05
+        },
+        {
+          "month": 202603,
+          "pop": 41.13
+        },
+        {
+          "month": 202604,
+          "pop": 42.94
+        },
+        {
+          "month": 202605,
+          "pop": 44.57
+        },
+        {
+          "month": 202606,
+          "pop": 45.42
+        }
+      ]
+    },
+    {
+      "package": "gnome-text-editor",
+      "slope": 0.9968,
+      "r_squared": 0.7683,
+      "first_pop": 11.23,
+      "last_pop": 16.3,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 11.23
+        },
+        {
+          "month": 202601,
+          "pop": 11.3
+        },
+        {
+          "month": 202602,
+          "pop": 14.65
+        },
+        {
+          "month": 202603,
+          "pop": 15.91
+        },
+        {
+          "month": 202604,
+          "pop": 17.05
+        },
+        {
+          "month": 202605,
+          "pop": 16.45
+        },
+        {
+          "month": 202606,
+          "pop": 16.3
+        }
+      ]
+    },
+    {
+      "package": "kate",
+      "slope": 0.7746,
+      "r_squared": 0.882,
+      "first_pop": 32.04,
+      "last_pop": 36.33,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 32.04
+        },
+        {
+          "month": 202601,
+          "pop": 31.38
+        },
+        {
+          "month": 202602,
+          "pop": 34.19
+        },
+        {
+          "month": 202603,
+          "pop": 34.18
+        },
+        {
+          "month": 202604,
+          "pop": 34.63
+        },
+        {
+          "month": 202605,
+          "pop": 35.57
+        },
+        {
+          "month": 202606,
+          "pop": 36.33
+        }
+      ]
+    },
+    {
+      "package": "nano",
+      "slope": 0.7118,
+      "r_squared": 0.8888,
+      "first_pop": 65.57,
+      "last_pop": 70.18,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 65.57
+        },
+        {
+          "month": 202601,
+          "pop": 65.51
+        },
+        {
+          "month": 202602,
+          "pop": 67.33
+        },
+        {
+          "month": 202603,
+          "pop": 68.06
+        },
+        {
+          "month": 202604,
+          "pop": 67.97
+        },
+        {
+          "month": 202605,
+          "pop": 68.24
+        },
+        {
+          "month": 202606,
+          "pop": 70.18
+        }
+      ]
+    },
+    {
+      "package": "micro",
+      "slope": 0.6864,
+      "r_squared": 0.995,
+      "first_pop": 9.43,
+      "last_pop": 13.62,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.43
+        },
+        {
+          "month": 202601,
+          "pop": 10.18
+        },
+        {
+          "month": 202602,
+          "pop": 11.09
+        },
+        {
+          "month": 202603,
+          "pop": 11.69
+        },
+        {
+          "month": 202604,
+          "pop": 12.18
+        },
+        {
+          "month": 202605,
+          "pop": 12.96
+        },
+        {
+          "month": 202606,
+          "pop": 13.62
+        }
+      ]
+    },
+    {
+      "package": "mousepad",
+      "slope": 0.4296,
+      "r_squared": 0.4252,
+      "first_pop": 9.76,
+      "last_pop": 13.05,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.76
+        },
+        {
+          "month": 202601,
+          "pop": 8.89
+        },
+        {
+          "month": 202602,
+          "pop": 9.14
+        },
+        {
+          "month": 202603,
+          "pop": 9.47
+        },
+        {
+          "month": 202604,
+          "pop": 9.24
+        },
+        {
+          "month": 202605,
+          "pop": 9.92
+        },
+        {
+          "month": 202606,
+          "pop": 13.05
+        }
+      ]
+    },
+    {
+      "package": "zed",
+      "slope": 0.3539,
+      "r_squared": 0.8973,
+      "first_pop": 8.33,
+      "last_pop": 10.67,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 8.33
+        },
+        {
+          "month": 202601,
+          "pop": 8.86
+        },
+        {
+          "month": 202602,
+          "pop": 9.14
+        },
+        {
+          "month": 202603,
+          "pop": 8.98
+        },
+        {
+          "month": 202604,
+          "pop": 9.37
+        },
+        {
+          "month": 202605,
+          "pop": 10.19
+        },
+        {
+          "month": 202606,
+          "pop": 10.67
+        }
+      ]
+    },
+    {
+      "package": "code",
+      "slope": 0.22,
+      "r_squared": 0.8335,
+      "first_pop": 14.15,
+      "last_pop": 15.56,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 14.15
+        },
+        {
+          "month": 202601,
+          "pop": 14.15
+        },
+        {
+          "month": 202602,
+          "pop": 14.25
+        },
+        {
+          "month": 202603,
+          "pop": 14.34
+        },
+        {
+          "month": 202604,
+          "pop": 14.6
+        },
+        {
+          "month": 202605,
+          "pop": 14.94
+        },
+        {
+          "month": 202606,
+          "pop": 15.56
+        }
+      ]
+    },
+    {
+      "package": "helix",
+      "slope": 0.0246,
+      "r_squared": 0.0517,
+      "first_pop": 7.79,
+      "last_pop": 8.25,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 7.79
+        },
+        {
+          "month": 202601,
+          "pop": 8.48
+        },
+        {
+          "month": 202602,
+          "pop": 8
+        },
+        {
+          "month": 202603,
+          "pop": 7.86
+        },
+        {
+          "month": 202604,
+          "pop": 8.11
+        },
+        {
+          "month": 202605,
+          "pop": 8.08
+        },
+        {
+          "month": 202606,
+          "pop": 8.25
+        }
+      ]
+    },
+    {
+      "package": "xed",
+      "slope": 0.0111,
+      "r_squared": 0.1188,
+      "first_pop": 2.4,
+      "last_pop": 2.43,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 2.4
+        },
+        {
+          "month": 202601,
+          "pop": 2.3
+        },
+        {
+          "month": 202602,
+          "pop": 2.35
+        },
+        {
+          "month": 202603,
+          "pop": 2.49
+        },
+        {
+          "month": 202604,
+          "pop": 2.47
+        },
+        {
+          "month": 202605,
+          "pop": 2.35
+        },
+        {
+          "month": 202606,
+          "pop": 2.43
+        }
+      ]
+    },
+    {
+      "package": "orbiton-nano",
+      "slope": -0.0032,
+      "r_squared": 0.375,
+      "first_pop": 0.02,
+      "last_pop": 0.01,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.02
+        },
+        {
+          "month": 202601,
+          "pop": 0.04
+        },
+        {
+          "month": 202602,
+          "pop": 0.04
+        },
+        {
+          "month": 202603,
+          "pop": 0.02
+        },
+        {
+          "month": 202604,
+          "pop": 0.02
+        },
+        {
+          "month": 202605,
+          "pop": 0.02
+        },
+        {
+          "month": 202606,
+          "pop": 0.01
+        }
+      ]
+    },
+    {
+      "package": "vis",
+      "slope": -0.0061,
+      "r_squared": 0.0488,
+      "first_pop": 0.63,
+      "last_pop": 0.62,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.63
+        },
+        {
+          "month": 202601,
+          "pop": 0.57
+        },
+        {
+          "month": 202602,
+          "pop": 0.59
+        },
+        {
+          "month": 202603,
+          "pop": 0.5
+        },
+        {
+          "month": 202604,
+          "pop": 0.47
+        },
+        {
+          "month": 202605,
+          "pop": 0.56
+        },
+        {
+          "month": 202606,
+          "pop": 0.62
+        }
+      ]
+    },
+    {
+      "package": "e3",
+      "slope": -0.0068,
+      "r_squared": 0.5641,
+      "first_pop": 0.26,
+      "last_pop": 0.21,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.26
+        },
+        {
+          "month": 202601,
+          "pop": 0.22
+        },
+        {
+          "month": 202602,
+          "pop": 0.22
+        },
+        {
+          "month": 202603,
+          "pop": 0.21
+        },
+        {
+          "month": 202604,
+          "pop": 0.2
+        },
+        {
+          "month": 202605,
+          "pop": 0.21
+        },
+        {
+          "month": 202606,
+          "pop": 0.21
+        }
+      ]
+    },
+    {
+      "package": "scite",
+      "slope": -0.0068,
+      "r_squared": 0.5503,
+      "first_pop": 0.63,
+      "last_pop": 0.58,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.63
+        },
+        {
+          "month": 202601,
+          "pop": 0.6
+        },
+        {
+          "month": 202602,
+          "pop": 0.58
+        },
+        {
+          "month": 202603,
+          "pop": 0.59
+        },
+        {
+          "month": 202604,
+          "pop": 0.6
+        },
+        {
+          "month": 202605,
+          "pop": 0.57
+        },
+        {
+          "month": 202606,
+          "pop": 0.58
+        }
+      ]
+    },
+    {
+      "package": "gobby",
+      "slope": -0.0179,
+      "r_squared": 0.7476,
+      "first_pop": 0.3,
+      "last_pop": 0.2,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.3
+        },
+        {
+          "month": 202601,
+          "pop": 0.28
+        },
+        {
+          "month": 202602,
+          "pop": 0.21
+        },
+        {
+          "month": 202603,
+          "pop": 0.21
+        },
+        {
+          "month": 202604,
+          "pop": 0.21
+        },
+        {
+          "month": 202605,
+          "pop": 0.18
+        },
+        {
+          "month": 202606,
+          "pop": 0.2
+        }
+      ]
+    },
+    {
+      "package": "orbiton",
+      "slope": -0.0268,
+      "r_squared": 0.7401,
+      "first_pop": 0.37,
+      "last_pop": 0.27,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.37
+        },
+        {
+          "month": 202601,
+          "pop": 0.44
+        },
+        {
+          "month": 202602,
+          "pop": 0.34
+        },
+        {
+          "month": 202603,
+          "pop": 0.31
+        },
+        {
+          "month": 202604,
+          "pop": 0.29
+        },
+        {
+          "month": 202605,
+          "pop": 0.24
+        },
+        {
+          "month": 202606,
+          "pop": 0.27
+        }
+      ]
+    },
+    {
+      "package": "kakoune",
+      "slope": -0.0271,
+      "r_squared": 0.2676,
+      "first_pop": 1.72,
+      "last_pop": 1.67,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.72
+        },
+        {
+          "month": 202601,
+          "pop": 1.66
+        },
+        {
+          "month": 202602,
+          "pop": 1.66
+        },
+        {
+          "month": 202603,
+          "pop": 1.49
+        },
+        {
+          "month": 202604,
+          "pop": 1.47
+        },
+        {
+          "month": 202605,
+          "pop": 1.45
+        },
+        {
+          "month": 202606,
+          "pop": 1.67
+        }
+      ]
+    },
+    {
+      "package": "notepadqq",
+      "slope": -0.1025,
+      "r_squared": 0.8308,
+      "first_pop": 1.9,
+      "last_pop": 1.17,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.9
+        },
+        {
+          "month": 202601,
+          "pop": 1.64
+        },
+        {
+          "month": 202602,
+          "pop": 1.5
+        },
+        {
+          "month": 202603,
+          "pop": 1.46
+        },
+        {
+          "month": 202604,
+          "pop": 1.58
+        },
+        {
+          "month": 202605,
+          "pop": 1.26
+        },
+        {
+          "month": 202606,
+          "pop": 1.17
+        }
+      ]
+    },
+    {
+      "package": "geany",
+      "slope": -0.1029,
+      "r_squared": 0.6703,
+      "first_pop": 5.94,
+      "last_pop": 5.3,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 5.94
+        },
+        {
+          "month": 202601,
+          "pop": 5.43
+        },
+        {
+          "month": 202602,
+          "pop": 5.51
+        },
+        {
+          "month": 202603,
+          "pop": 5.36
+        },
+        {
+          "month": 202604,
+          "pop": 5.21
+        },
+        {
+          "month": 202605,
+          "pop": 5.1
+        },
+        {
+          "month": 202606,
+          "pop": 5.3
+        }
+      ]
+    },
+    {
+      "package": "leafpad",
+      "slope": -0.1418,
+      "r_squared": 0.8907,
+      "first_pop": 2.84,
+      "last_pop": 2,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 2.84
+        },
+        {
+          "month": 202601,
+          "pop": 2.55
+        },
+        {
+          "month": 202602,
+          "pop": 2.28
+        },
+        {
+          "month": 202603,
+          "pop": 2.24
+        },
+        {
+          "month": 202604,
+          "pop": 2.09
+        },
+        {
+          "month": 202605,
+          "pop": 1.92
+        },
+        {
+          "month": 202606,
+          "pop": 2
+        }
+      ]
+    },
+    {
+      "package": "emacs",
+      "slope": -0.2057,
+      "r_squared": 0.6668,
+      "first_pop": 9.94,
+      "last_pop": 8.8,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.94
+        },
+        {
+          "month": 202601,
+          "pop": 9.47
+        },
+        {
+          "month": 202602,
+          "pop": 8.96
+        },
+        {
+          "month": 202603,
+          "pop": 8.56
+        },
+        {
+          "month": 202604,
+          "pop": 8.56
+        },
+        {
+          "month": 202605,
+          "pop": 8.5
+        },
+        {
+          "month": 202606,
+          "pop": 8.8
+        }
+      ]
+    },
+    {
+      "package": "ed",
+      "slope": -0.2064,
+      "r_squared": 0.7135,
+      "first_pop": 10.94,
+      "last_pop": 10.05,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 10.94
+        },
+        {
+          "month": 202601,
+          "pop": 10.96
+        },
+        {
+          "month": 202602,
+          "pop": 10.41
+        },
+        {
+          "month": 202603,
+          "pop": 9.96
+        },
+        {
+          "month": 202604,
+          "pop": 9.7
+        },
+        {
+          "month": 202605,
+          "pop": 9.76
+        },
+        {
+          "month": 202606,
+          "pop": 10.05
+        }
+      ]
+    },
+    {
+      "package": "gedit",
+      "slope": -0.2729,
+      "r_squared": 0.6644,
+      "first_pop": 12.59,
+      "last_pop": 11.02,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 12.59
+        },
+        {
+          "month": 202601,
+          "pop": 11.55
+        },
+        {
+          "month": 202602,
+          "pop": 11.35
+        },
+        {
+          "month": 202603,
+          "pop": 10.98
+        },
+        {
+          "month": 202604,
+          "pop": 10.48
+        },
+        {
+          "month": 202605,
+          "pop": 10.52
+        },
+        {
+          "month": 202606,
+          "pop": 11.02
+        }
+      ]
+    },
+    {
+      "package": "vi",
+      "slope": -7.5536,
+      "r_squared": 0.753,
+      "first_pop": 44.73,
+      "last_pop": 1.97,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 44.73
+        },
+        {
+          "month": 202601,
+          "pop": 41.84
+        },
+        {
+          "month": 202602,
+          "pop": 10.26
+        },
+        {
+          "month": 202603,
+          "pop": 6.01
+        },
+        {
+          "month": 202604,
+          "pop": 4.44
+        },
+        {
+          "month": 202605,
+          "pop": 3.14
+        },
+        {
+          "month": 202606,
+          "pop": 1.97
+        }
+      ]
+    }
+  ],
+  "File Managers": [
+    {
+      "package": "dolphin",
+      "slope": 0.965,
+      "r_squared": 0.9233,
+      "first_pop": 38.66,
+      "last_pop": 44.24,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 38.66
+        },
+        {
+          "month": 202601,
+          "pop": 38.52
+        },
+        {
+          "month": 202602,
+          "pop": 41.46
+        },
+        {
+          "month": 202603,
+          "pop": 41.41
+        },
+        {
+          "month": 202604,
+          "pop": 41.94
+        },
+        {
+          "month": 202605,
+          "pop": 43.42
+        },
+        {
+          "month": 202606,
+          "pop": 44.24
+        }
+      ]
+    },
+    {
+      "package": "nemo",
+      "slope": 0.8807,
+      "r_squared": 0.8116,
+      "first_pop": 7.94,
+      "last_pop": 11.89,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 7.94
+        },
+        {
+          "month": 202601,
+          "pop": 7.44
+        },
+        {
+          "month": 202602,
+          "pop": 7.37
+        },
+        {
+          "month": 202603,
+          "pop": 10.16
+        },
+        {
+          "month": 202604,
+          "pop": 11.8
+        },
+        {
+          "month": 202605,
+          "pop": 11.63
+        },
+        {
+          "month": 202606,
+          "pop": 11.89
+        }
+      ]
+    },
+    {
+      "package": "thunar",
+      "slope": 0.7225,
+      "r_squared": 0.7391,
+      "first_pop": 21.05,
+      "last_pop": 26.36,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 21.05
+        },
+        {
+          "month": 202601,
+          "pop": 21.44
+        },
+        {
+          "month": 202602,
+          "pop": 24.08
+        },
+        {
+          "month": 202603,
+          "pop": 24.39
+        },
+        {
+          "month": 202604,
+          "pop": 23.98
+        },
+        {
+          "month": 202605,
+          "pop": 23.64
+        },
+        {
+          "month": 202606,
+          "pop": 26.36
+        }
+      ]
+    },
+    {
+      "package": "nautilus",
+      "slope": 0.2032,
+      "r_squared": 0.4697,
+      "first_pop": 26.61,
+      "last_pop": 27.44,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 26.61
+        },
+        {
+          "month": 202601,
+          "pop": 25.33
+        },
+        {
+          "month": 202602,
+          "pop": 26.59
+        },
+        {
+          "month": 202603,
+          "pop": 26.34
+        },
+        {
+          "month": 202604,
+          "pop": 26.77
+        },
+        {
+          "month": 202605,
+          "pop": 26.84
+        },
+        {
+          "month": 202606,
+          "pop": 27.44
+        }
+      ]
+    },
+    {
+      "package": "konqueror",
+      "slope": -0.0368,
+      "r_squared": 0.1379,
+      "first_pop": 9.44,
+      "last_pop": 9.31,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.44
+        },
+        {
+          "month": 202601,
+          "pop": 9.09
+        },
+        {
+          "month": 202602,
+          "pop": 9.22
+        },
+        {
+          "month": 202603,
+          "pop": 8.89
+        },
+        {
+          "month": 202604,
+          "pop": 8.98
+        },
+        {
+          "month": 202605,
+          "pop": 8.89
+        },
+        {
+          "month": 202606,
+          "pop": 9.31
+        }
+      ]
+    },
+    {
+      "package": "caja",
+      "slope": -0.0982,
+      "r_squared": 0.8043,
+      "first_pop": 2.65,
+      "last_pop": 2.14,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 2.65
+        },
+        {
+          "month": 202601,
+          "pop": 2.45
+        },
+        {
+          "month": 202602,
+          "pop": 2.3
+        },
+        {
+          "month": 202603,
+          "pop": 2.22
+        },
+        {
+          "month": 202604,
+          "pop": 2.14
+        },
+        {
+          "month": 202605,
+          "pop": 1.92
+        },
+        {
+          "month": 202606,
+          "pop": 2.14
+        }
+      ]
+    },
+    {
+      "package": "pcmanfm",
+      "slope": -0.1064,
+      "r_squared": 0.5702,
+      "first_pop": 6.94,
+      "last_pop": 6.28,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 6.94
+        },
+        {
+          "month": 202601,
+          "pop": 6.37
+        },
+        {
+          "month": 202602,
+          "pop": 6.41
+        },
+        {
+          "month": 202603,
+          "pop": 6.15
+        },
+        {
+          "month": 202604,
+          "pop": 6.17
+        },
+        {
+          "month": 202605,
+          "pop": 5.99
+        },
+        {
+          "month": 202606,
+          "pop": 6.28
+        }
+      ]
+    },
+    {
+      "package": "mc",
+      "slope": -0.2111,
+      "r_squared": 0.7707,
+      "first_pop": 16.96,
+      "last_pop": 15.98,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 16.96
+        },
+        {
+          "month": 202601,
+          "pop": 16.8
+        },
+        {
+          "month": 202602,
+          "pop": 16.35
+        },
+        {
+          "month": 202603,
+          "pop": 16.54
+        },
+        {
+          "month": 202604,
+          "pop": 16.08
+        },
+        {
+          "month": 202605,
+          "pop": 15.45
+        },
+        {
+          "month": 202606,
+          "pop": 15.98
+        }
+      ]
+    }
+  ],
+  "Instant Messaging Clients": [
+    {
+      "package": "discord",
+      "slope": 0.6,
+      "r_squared": 0.8262,
+      "first_pop": 26.84,
+      "last_pop": 30.33,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 26.84
+        },
+        {
+          "month": 202601,
+          "pop": 26.29
+        },
+        {
+          "month": 202602,
+          "pop": 28.87
+        },
+        {
+          "month": 202603,
+          "pop": 28.67
+        },
+        {
+          "month": 202604,
+          "pop": 28.86
+        },
+        {
+          "month": 202605,
+          "pop": 29.46
+        },
+        {
+          "month": 202606,
+          "pop": 30.33
+        }
+      ]
+    },
+    {
+      "package": "telegram-desktop",
+      "slope": 0.3343,
+      "r_squared": 0.5508,
+      "first_pop": 20.35,
+      "last_pop": 22.24,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 20.35
+        },
+        {
+          "month": 202601,
+          "pop": 19.32
+        },
+        {
+          "month": 202602,
+          "pop": 20.41
+        },
+        {
+          "month": 202603,
+          "pop": 19.76
+        },
+        {
+          "month": 202604,
+          "pop": 20.2
+        },
+        {
+          "month": 202605,
+          "pop": 21.27
+        },
+        {
+          "month": 202606,
+          "pop": 22.24
+        }
+      ]
+    },
+    {
+      "package": "signal-desktop",
+      "slope": 0.25,
+      "r_squared": 0.8791,
+      "first_pop": 17.64,
+      "last_pop": 19.26,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 17.64
+        },
+        {
+          "month": 202601,
+          "pop": 17.75
+        },
+        {
+          "month": 202602,
+          "pop": 18.52
+        },
+        {
+          "month": 202603,
+          "pop": 18.32
+        },
+        {
+          "month": 202604,
+          "pop": 18.4
+        },
+        {
+          "month": 202605,
+          "pop": 18.88
+        },
+        {
+          "month": 202606,
+          "pop": 19.26
+        }
+      ]
+    },
+    {
+      "package": "element-desktop",
+      "slope": 0.2454,
+      "r_squared": 0.9263,
+      "first_pop": 8.3,
+      "last_pop": 9.71,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 8.3
+        },
+        {
+          "month": 202601,
+          "pop": 8.25
+        },
+        {
+          "month": 202602,
+          "pop": 8.82
+        },
+        {
+          "month": 202603,
+          "pop": 9.22
+        },
+        {
+          "month": 202604,
+          "pop": 9.2
+        },
+        {
+          "month": 202605,
+          "pop": 9.38
+        },
+        {
+          "month": 202606,
+          "pop": 9.71
+        }
+      ]
+    },
+    {
+      "package": "konversation",
+      "slope": 0.2196,
+      "r_squared": 0.7065,
+      "first_pop": 10.53,
+      "last_pop": 11.55,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 10.53
+        },
+        {
+          "month": 202601,
+          "pop": 10.05
+        },
+        {
+          "month": 202602,
+          "pop": 10.97
+        },
+        {
+          "month": 202603,
+          "pop": 11.27
+        },
+        {
+          "month": 202604,
+          "pop": 11.58
+        },
+        {
+          "month": 202605,
+          "pop": 11.29
+        },
+        {
+          "month": 202606,
+          "pop": 11.55
+        }
+      ]
+    },
+    {
+      "package": "deltachat-desktop",
+      "slope": 0.1711,
+      "r_squared": 0.7171,
+      "first_pop": 0.31,
+      "last_pop": 1.47,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.31
+        },
+        {
+          "month": 202601,
+          "pop": 0.41
+        },
+        {
+          "month": 202602,
+          "pop": 0.46
+        },
+        {
+          "month": 202603,
+          "pop": 0.48
+        },
+        {
+          "month": 202604,
+          "pop": 0.43
+        },
+        {
+          "month": 202605,
+          "pop": 1.08
+        },
+        {
+          "month": 202606,
+          "pop": 1.47
+        }
+      ]
+    },
+    {
+      "package": "nheko",
+      "slope": 0.0575,
+      "r_squared": 0.6256,
+      "first_pop": 1.94,
+      "last_pop": 2.14,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.94
+        },
+        {
+          "month": 202601,
+          "pop": 1.91
+        },
+        {
+          "month": 202602,
+          "pop": 1.81
+        },
+        {
+          "month": 202603,
+          "pop": 2.02
+        },
+        {
+          "month": 202604,
+          "pop": 2.2
+        },
+        {
+          "month": 202605,
+          "pop": 2.22
+        },
+        {
+          "month": 202606,
+          "pop": 2.14
+        }
+      ]
+    },
+    {
+      "package": "chatty",
+      "slope": 0.0393,
+      "r_squared": 0.9161,
+      "first_pop": 0.81,
+      "last_pop": 1.03,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.81
+        },
+        {
+          "month": 202601,
+          "pop": 0.78
+        },
+        {
+          "month": 202602,
+          "pop": 0.83
+        },
+        {
+          "month": 202603,
+          "pop": 0.87
+        },
+        {
+          "month": 202604,
+          "pop": 0.93
+        },
+        {
+          "month": 202605,
+          "pop": 0.95
+        },
+        {
+          "month": 202606,
+          "pop": 1.03
+        }
+      ]
+    },
+    {
+      "package": "gajim",
+      "slope": 0.0293,
+      "r_squared": 0.397,
+      "first_pop": 2.06,
+      "last_pop": 2.1,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 2.06
+        },
+        {
+          "month": 202601,
+          "pop": 2.01
+        },
+        {
+          "month": 202602,
+          "pop": 1.97
+        },
+        {
+          "month": 202603,
+          "pop": 2.11
+        },
+        {
+          "month": 202604,
+          "pop": 2.23
+        },
+        {
+          "month": 202605,
+          "pop": 2.23
+        },
+        {
+          "month": 202606,
+          "pop": 2.1
+        }
+      ]
+    },
+    {
+      "package": "neochat",
+      "slope": 0.0271,
+      "r_squared": 0.1664,
+      "first_pop": 8.32,
+      "last_pop": 8.63,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 8.32
+        },
+        {
+          "month": 202601,
+          "pop": 8.42
+        },
+        {
+          "month": 202602,
+          "pop": 8.45
+        },
+        {
+          "month": 202603,
+          "pop": 8.18
+        },
+        {
+          "month": 202604,
+          "pop": 8.28
+        },
+        {
+          "month": 202605,
+          "pop": 8.42
+        },
+        {
+          "month": 202606,
+          "pop": 8.63
+        }
+      ]
+    },
+    {
+      "package": "kaidan",
+      "slope": 0.0171,
+      "r_squared": 0.4438,
+      "first_pop": 0.34,
+      "last_pop": 0.45,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.34
+        },
+        {
+          "month": 202601,
+          "pop": 0.41
+        },
+        {
+          "month": 202602,
+          "pop": 0.47
+        },
+        {
+          "month": 202603,
+          "pop": 0.49
+        },
+        {
+          "month": 202604,
+          "pop": 0.5
+        },
+        {
+          "month": 202605,
+          "pop": 0.47
+        },
+        {
+          "month": 202606,
+          "pop": 0.45
+        }
+      ]
+    },
+    {
+      "package": "irssi",
+      "slope": 0.0125,
+      "r_squared": 0.0065,
+      "first_pop": 7.51,
+      "last_pop": 7.39,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 7.51
+        },
+        {
+          "month": 202601,
+          "pop": 7.33
+        },
+        {
+          "month": 202602,
+          "pop": 7.38
+        },
+        {
+          "month": 202603,
+          "pop": 8.11
+        },
+        {
+          "month": 202604,
+          "pop": 8.03
+        },
+        {
+          "month": 202605,
+          "pop": 7.36
+        },
+        {
+          "month": 202606,
+          "pop": 7.39
+        }
+      ]
+    },
+    {
+      "package": "psi",
+      "slope": 0.0071,
+      "r_squared": 0.1558,
+      "first_pop": 0.36,
+      "last_pop": 0.41,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.36
+        },
+        {
+          "month": 202601,
+          "pop": 0.38
+        },
+        {
+          "month": 202602,
+          "pop": 0.48
+        },
+        {
+          "month": 202603,
+          "pop": 0.42
+        },
+        {
+          "month": 202604,
+          "pop": 0.41
+        },
+        {
+          "month": 202605,
+          "pop": 0.44
+        },
+        {
+          "month": 202606,
+          "pop": 0.41
+        }
+      ]
+    },
+    {
+      "package": "senpai",
+      "slope": 0.0064,
+      "r_squared": 0.1071,
+      "first_pop": 0.6,
+      "last_pop": 0.62,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.6
+        },
+        {
+          "month": 202601,
+          "pop": 0.54
+        },
+        {
+          "month": 202602,
+          "pop": 0.51
+        },
+        {
+          "month": 202603,
+          "pop": 0.53
+        },
+        {
+          "month": 202604,
+          "pop": 0.53
+        },
+        {
+          "month": 202605,
+          "pop": 0.59
+        },
+        {
+          "month": 202606,
+          "pop": 0.62
+        }
+      ]
+    },
+    {
+      "package": "profanity",
+      "slope": 0.005,
+      "r_squared": 0.0652,
+      "first_pop": 0.77,
+      "last_pop": 0.84,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.77
+        },
+        {
+          "month": 202601,
+          "pop": 0.77
+        },
+        {
+          "month": 202602,
+          "pop": 0.77
+        },
+        {
+          "month": 202603,
+          "pop": 0.8
+        },
+        {
+          "month": 202604,
+          "pop": 0.82
+        },
+        {
+          "month": 202605,
+          "pop": 0.71
+        },
+        {
+          "month": 202606,
+          "pop": 0.84
+        }
+      ]
+    },
+    {
+      "package": "caprine",
+      "slope": 0.0039,
+      "r_squared": 0.1088,
+      "first_pop": 0.22,
+      "last_pop": 0.27,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.22
+        },
+        {
+          "month": 202601,
+          "pop": 0.26
+        },
+        {
+          "month": 202602,
+          "pop": 0.3
+        },
+        {
+          "month": 202603,
+          "pop": 0.28
+        },
+        {
+          "month": 202604,
+          "pop": 0.28
+        },
+        {
+          "month": 202605,
+          "pop": 0.25
+        },
+        {
+          "month": 202606,
+          "pop": 0.27
+        }
+      ]
+    },
+    {
+      "package": "pork",
+      "slope": -0.0007,
+      "r_squared": 0.025,
+      "first_pop": 0.05,
+      "last_pop": 0.06,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.05
+        },
+        {
+          "month": 202601,
+          "pop": 0.07
+        },
+        {
+          "month": 202602,
+          "pop": 0.05
+        },
+        {
+          "month": 202603,
+          "pop": 0.06
+        },
+        {
+          "month": 202604,
+          "pop": 0.06
+        },
+        {
+          "month": 202605,
+          "pop": 0.04
+        },
+        {
+          "month": 202606,
+          "pop": 0.06
+        }
+      ]
+    },
+    {
+      "package": "tiny",
+      "slope": -0.0011,
+      "r_squared": 0.0074,
+      "first_pop": 0.31,
+      "last_pop": 0.3,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.31
+        },
+        {
+          "month": 202601,
+          "pop": 0.26
+        },
+        {
+          "month": 202602,
+          "pop": 0.28
+        },
+        {
+          "month": 202603,
+          "pop": 0.23
+        },
+        {
+          "month": 202604,
+          "pop": 0.28
+        },
+        {
+          "month": 202605,
+          "pop": 0.26
+        },
+        {
+          "month": 202606,
+          "pop": 0.3
+        }
+      ]
+    },
+    {
+      "package": "mcabber",
+      "slope": -0.0021,
+      "r_squared": 0.0433,
+      "first_pop": 0.32,
+      "last_pop": 0.32,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.32
+        },
+        {
+          "month": 202601,
+          "pop": 0.29
+        },
+        {
+          "month": 202602,
+          "pop": 0.34
+        },
+        {
+          "month": 202603,
+          "pop": 0.29
+        },
+        {
+          "month": 202604,
+          "pop": 0.28
+        },
+        {
+          "month": 202605,
+          "pop": 0.29
+        },
+        {
+          "month": 202606,
+          "pop": 0.32
+        }
+      ]
+    },
+    {
+      "package": "toxic",
+      "slope": -0.0029,
+      "r_squared": 0.0468,
+      "first_pop": 0.43,
+      "last_pop": 0.45,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.43
+        },
+        {
+          "month": 202601,
+          "pop": 0.42
+        },
+        {
+          "month": 202602,
+          "pop": 0.43
+        },
+        {
+          "month": 202603,
+          "pop": 0.43
+        },
+        {
+          "month": 202604,
+          "pop": 0.41
+        },
+        {
+          "month": 202605,
+          "pop": 0.36
+        },
+        {
+          "month": 202606,
+          "pop": 0.45
+        }
+      ]
+    },
+    {
+      "package": "dino",
+      "slope": -0.0046,
+      "r_squared": 0.0248,
+      "first_pop": 1.5,
+      "last_pop": 1.37,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.5
+        },
+        {
+          "month": 202601,
+          "pop": 1.38
+        },
+        {
+          "month": 202602,
+          "pop": 1.3
+        },
+        {
+          "month": 202603,
+          "pop": 1.42
+        },
+        {
+          "month": 202604,
+          "pop": 1.42
+        },
+        {
+          "month": 202605,
+          "pop": 1.45
+        },
+        {
+          "month": 202606,
+          "pop": 1.37
+        }
+      ]
+    },
+    {
+      "package": "wire-desktop",
+      "slope": -0.0104,
+      "r_squared": 0.338,
+      "first_pop": 0.3,
+      "last_pop": 0.26,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.3
+        },
+        {
+          "month": 202601,
+          "pop": 0.38
+        },
+        {
+          "month": 202602,
+          "pop": 0.3
+        },
+        {
+          "month": 202603,
+          "pop": 0.34
+        },
+        {
+          "month": 202604,
+          "pop": 0.31
+        },
+        {
+          "month": 202605,
+          "pop": 0.29
+        },
+        {
+          "month": 202606,
+          "pop": 0.26
+        }
+      ]
+    },
+    {
+      "package": "gomuks",
+      "slope": -0.0107,
+      "r_squared": 0.2478,
+      "first_pop": 0.6,
+      "last_pop": 0.52,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.6
+        },
+        {
+          "month": 202601,
+          "pop": 0.53
+        },
+        {
+          "month": 202602,
+          "pop": 0.61
+        },
+        {
+          "month": 202603,
+          "pop": 0.58
+        },
+        {
+          "month": 202604,
+          "pop": 0.61
+        },
+        {
+          "month": 202605,
+          "pop": 0.5
+        },
+        {
+          "month": 202606,
+          "pop": 0.52
+        }
+      ]
+    },
+    {
+      "package": "kvirc",
+      "slope": -0.0114,
+      "r_squared": 0.2963,
+      "first_pop": 0.77,
+      "last_pop": 0.73,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.77
+        },
+        {
+          "month": 202601,
+          "pop": 0.73
+        },
+        {
+          "month": 202602,
+          "pop": 0.69
+        },
+        {
+          "month": 202603,
+          "pop": 0.73
+        },
+        {
+          "month": 202604,
+          "pop": 0.65
+        },
+        {
+          "month": 202605,
+          "pop": 0.65
+        },
+        {
+          "month": 202606,
+          "pop": 0.73
+        }
+      ]
+    },
+    {
+      "package": "utox",
+      "slope": -0.0186,
+      "r_squared": 0.336,
+      "first_pop": 0.71,
+      "last_pop": 0.68,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.71
+        },
+        {
+          "month": 202601,
+          "pop": 0.8
+        },
+        {
+          "month": 202602,
+          "pop": 0.66
+        },
+        {
+          "month": 202603,
+          "pop": 0.74
+        },
+        {
+          "month": 202604,
+          "pop": 0.61
+        },
+        {
+          "month": 202605,
+          "pop": 0.61
+        },
+        {
+          "month": 202606,
+          "pop": 0.68
+        }
+      ]
+    },
+    {
+      "package": "fractal",
+      "slope": -0.0193,
+      "r_squared": 0.6532,
+      "first_pop": 2.06,
+      "last_pop": 1.99,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 2.06
+        },
+        {
+          "month": 202601,
+          "pop": 2.11
+        },
+        {
+          "month": 202602,
+          "pop": 2.02
+        },
+        {
+          "month": 202603,
+          "pop": 2.04
+        },
+        {
+          "month": 202604,
+          "pop": 1.97
+        },
+        {
+          "month": 202605,
+          "pop": 1.97
+        },
+        {
+          "month": 202606,
+          "pop": 1.99
+        }
+      ]
+    },
+    {
+      "package": "finch",
+      "slope": -0.03,
+      "r_squared": 0.8243,
+      "first_pop": 0.55,
+      "last_pop": 0.42,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.55
+        },
+        {
+          "month": 202601,
+          "pop": 0.6
+        },
+        {
+          "month": 202602,
+          "pop": 0.56
+        },
+        {
+          "month": 202603,
+          "pop": 0.53
+        },
+        {
+          "month": 202604,
+          "pop": 0.45
+        },
+        {
+          "month": 202605,
+          "pop": 0.43
+        },
+        {
+          "month": 202606,
+          "pop": 0.42
+        }
+      ]
+    },
+    {
+      "package": "kopete",
+      "slope": -0.0318,
+      "r_squared": 0.6659,
+      "first_pop": 0.77,
+      "last_pop": 0.56,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.77
+        },
+        {
+          "month": 202601,
+          "pop": 0.6
+        },
+        {
+          "month": 202602,
+          "pop": 0.64
+        },
+        {
+          "month": 202603,
+          "pop": 0.64
+        },
+        {
+          "month": 202604,
+          "pop": 0.56
+        },
+        {
+          "month": 202605,
+          "pop": 0.51
+        },
+        {
+          "month": 202606,
+          "pop": 0.56
+        }
+      ]
+    },
+    {
+      "package": "jami-qt",
+      "slope": -0.0393,
+      "r_squared": 0.7068,
+      "first_pop": 1.34,
+      "last_pop": 1.19,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.34
+        },
+        {
+          "month": 202601,
+          "pop": 1.45
+        },
+        {
+          "month": 202602,
+          "pop": 1.31
+        },
+        {
+          "month": 202603,
+          "pop": 1.27
+        },
+        {
+          "month": 202604,
+          "pop": 1.28
+        },
+        {
+          "month": 202605,
+          "pop": 1.14
+        },
+        {
+          "month": 202606,
+          "pop": 1.19
+        }
+      ]
+    },
+    {
+      "package": "polari",
+      "slope": -0.1057,
+      "r_squared": 0.8174,
+      "first_pop": 3.91,
+      "last_pop": 3.31,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 3.91
+        },
+        {
+          "month": 202601,
+          "pop": 3.76
+        },
+        {
+          "month": 202602,
+          "pop": 3.58
+        },
+        {
+          "month": 202603,
+          "pop": 3.31
+        },
+        {
+          "month": 202604,
+          "pop": 3.32
+        },
+        {
+          "month": 202605,
+          "pop": 3.31
+        },
+        {
+          "month": 202606,
+          "pop": 3.31
+        }
+      ]
+    },
+    {
+      "package": "weechat",
+      "slope": -0.1464,
+      "r_squared": 0.7719,
+      "first_pop": 4.91,
+      "last_pop": 4.32,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 4.91
+        },
+        {
+          "month": 202601,
+          "pop": 5.24
+        },
+        {
+          "month": 202602,
+          "pop": 4.73
+        },
+        {
+          "month": 202603,
+          "pop": 4.52
+        },
+        {
+          "month": 202604,
+          "pop": 4.36
+        },
+        {
+          "month": 202605,
+          "pop": 4.26
+        },
+        {
+          "month": 202606,
+          "pop": 4.32
+        }
+      ]
+    },
+    {
+      "package": "hexchat",
+      "slope": -0.19,
+      "r_squared": 0.9162,
+      "first_pop": 4.53,
+      "last_pop": 3.47,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 4.53
+        },
+        {
+          "month": 202601,
+          "pop": 4.45
+        },
+        {
+          "month": 202602,
+          "pop": 3.89
+        },
+        {
+          "month": 202603,
+          "pop": 3.94
+        },
+        {
+          "month": 202604,
+          "pop": 3.69
+        },
+        {
+          "month": 202605,
+          "pop": 3.48
+        },
+        {
+          "month": 202606,
+          "pop": 3.47
+        }
+      ]
+    },
+    {
+      "package": "pidgin",
+      "slope": -0.2293,
+      "r_squared": 0.9155,
+      "first_pop": 3.5,
+      "last_pop": 2.23,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 3.5
+        },
+        {
+          "month": 202601,
+          "pop": 3.37
+        },
+        {
+          "month": 202602,
+          "pop": 2.75
+        },
+        {
+          "month": 202603,
+          "pop": 2.68
+        },
+        {
+          "month": 202604,
+          "pop": 2.38
+        },
+        {
+          "month": 202605,
+          "pop": 2.25
+        },
+        {
+          "month": 202606,
+          "pop": 2.23
+        }
+      ]
+    }
+  ],
+  "Shells": [
+    {
+      "package": "zsh",
+      "slope": 0.6011,
+      "r_squared": 0.8699,
+      "first_pop": 49.26,
+      "last_pop": 53.43,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 49.26
+        },
+        {
+          "month": 202601,
+          "pop": 50.5
+        },
+        {
+          "month": 202602,
+          "pop": 51.87
+        },
+        {
+          "month": 202603,
+          "pop": 51.99
+        },
+        {
+          "month": 202604,
+          "pop": 52.57
+        },
+        {
+          "month": 202605,
+          "pop": 52.31
+        },
+        {
+          "month": 202606,
+          "pop": 53.43
+        }
+      ]
+    },
+    {
+      "package": "fish",
+      "slope": 0.5693,
+      "r_squared": 0.9115,
+      "first_pop": 24.37,
+      "last_pop": 28.44,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 24.37
+        },
+        {
+          "month": 202601,
+          "pop": 25.77
+        },
+        {
+          "month": 202602,
+          "pop": 26.08
+        },
+        {
+          "month": 202603,
+          "pop": 25.92
+        },
+        {
+          "month": 202604,
+          "pop": 26.69
+        },
+        {
+          "month": 202605,
+          "pop": 27.33
+        },
+        {
+          "month": 202606,
+          "pop": 28.44
+        }
+      ]
+    },
+    {
+      "package": "bash",
+      "slope": 0.0514,
+      "r_squared": 0.375,
+      "first_pop": 99.52,
+      "last_pop": 100,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 99.52
+        },
+        {
+          "month": 202601,
+          "pop": 100
+        },
+        {
+          "month": 202602,
+          "pop": 100
+        },
+        {
+          "month": 202603,
+          "pop": 100
+        },
+        {
+          "month": 202604,
+          "pop": 100
+        },
+        {
+          "month": 202605,
+          "pop": 100
+        },
+        {
+          "month": 202606,
+          "pop": 100
+        }
+      ]
+    },
+    {
+      "package": "elvish",
+      "slope": -0.0079,
+      "r_squared": 0.2309,
+      "first_pop": 0.95,
+      "last_pop": 0.94,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.95
+        },
+        {
+          "month": 202601,
+          "pop": 0.96
+        },
+        {
+          "month": 202602,
+          "pop": 0.92
+        },
+        {
+          "month": 202603,
+          "pop": 0.89
+        },
+        {
+          "month": 202604,
+          "pop": 0.93
+        },
+        {
+          "month": 202605,
+          "pop": 0.86
+        },
+        {
+          "month": 202606,
+          "pop": 0.94
+        }
+      ]
+    },
+    {
+      "package": "dunesh",
+      "slope": -0.0111,
+      "r_squared": 0.5561,
+      "first_pop": 0.13,
+      "last_pop": 0.09,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.13
+        },
+        {
+          "month": 202601,
+          "pop": 0.15
+        },
+        {
+          "month": 202602,
+          "pop": 0.17
+        },
+        {
+          "month": 202603,
+          "pop": 0.14
+        },
+        {
+          "month": 202604,
+          "pop": 0.12
+        },
+        {
+          "month": 202605,
+          "pop": 0.08
+        },
+        {
+          "month": 202606,
+          "pop": 0.09
+        }
+      ]
+    },
+    {
+      "package": "xonsh",
+      "slope": -0.0461,
+      "r_squared": 0.708,
+      "first_pop": 1.22,
+      "last_pop": 1.01,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.22
+        },
+        {
+          "month": 202601,
+          "pop": 1.22
+        },
+        {
+          "month": 202602,
+          "pop": 1.03
+        },
+        {
+          "month": 202603,
+          "pop": 1.04
+        },
+        {
+          "month": 202604,
+          "pop": 0.95
+        },
+        {
+          "month": 202605,
+          "pop": 0.93
+        },
+        {
+          "month": 202606,
+          "pop": 1.01
+        }
+      ]
+    },
+    {
+      "package": "tcsh",
+      "slope": -0.0486,
+      "r_squared": 0.4667,
+      "first_pop": 3.03,
+      "last_pop": 2.84,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 3.03
+        },
+        {
+          "month": 202601,
+          "pop": 3.15
+        },
+        {
+          "month": 202602,
+          "pop": 2.88
+        },
+        {
+          "month": 202603,
+          "pop": 2.7
+        },
+        {
+          "month": 202604,
+          "pop": 2.83
+        },
+        {
+          "month": 202605,
+          "pop": 2.78
+        },
+        {
+          "month": 202606,
+          "pop": 2.84
+        }
+      ]
+    },
+    {
+      "package": "nushell",
+      "slope": -0.0496,
+      "r_squared": 0.2669,
+      "first_pop": 4.47,
+      "last_pop": 4.46,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 4.47
+        },
+        {
+          "month": 202601,
+          "pop": 4.77
+        },
+        {
+          "month": 202602,
+          "pop": 4.58
+        },
+        {
+          "month": 202603,
+          "pop": 4.21
+        },
+        {
+          "month": 202604,
+          "pop": 4.22
+        },
+        {
+          "month": 202605,
+          "pop": 4.27
+        },
+        {
+          "month": 202606,
+          "pop": 4.46
+        }
+      ]
+    },
+    {
+      "package": "oil",
+      "slope": -0.0889,
+      "r_squared": 0.6018,
+      "first_pop": 0.5,
+      "last_pop": 0.01,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.5
+        },
+        {
+          "month": 202601,
+          "pop": 0.57
+        },
+        {
+          "month": 202602,
+          "pop": 0.57
+        },
+        {
+          "month": 202603,
+          "pop": 0.57
+        },
+        {
+          "month": 202604,
+          "pop": 0.53
+        },
+        {
+          "month": 202605,
+          "pop": 0.08
+        },
+        {
+          "month": 202606,
+          "pop": 0.01
+        }
+      ]
+    },
+    {
+      "package": "dash",
+      "slope": -0.2571,
+      "r_squared": 0.7406,
+      "first_pop": 9.3,
+      "last_pop": 8.1,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.3
+        },
+        {
+          "month": 202601,
+          "pop": 9
+        },
+        {
+          "month": 202602,
+          "pop": 8.41
+        },
+        {
+          "month": 202603,
+          "pop": 8.13
+        },
+        {
+          "month": 202604,
+          "pop": 7.67
+        },
+        {
+          "month": 202605,
+          "pop": 7.57
+        },
+        {
+          "month": 202606,
+          "pop": 8.1
+        }
+      ]
+    }
+  ],
+  "System Languages": [
+    {
+      "package": "clang",
+      "slope": 1.5254,
+      "r_squared": 0.9672,
+      "first_pop": 67.73,
+      "last_pop": 77.26,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 67.73
+        },
+        {
+          "month": 202601,
+          "pop": 68.82
+        },
+        {
+          "month": 202602,
+          "pop": 71.81
+        },
+        {
+          "month": 202603,
+          "pop": 71.84
+        },
+        {
+          "month": 202604,
+          "pop": 73.05
+        },
+        {
+          "month": 202605,
+          "pop": 75.26
+        },
+        {
+          "month": 202606,
+          "pop": 77.26
+        }
+      ]
+    },
+    {
+      "package": "gcc",
+      "slope": 0.8236,
+      "r_squared": 0.9026,
+      "first_pop": 90.91,
+      "last_pop": 96.51,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 90.91
+        },
+        {
+          "month": 202601,
+          "pop": 91.52
+        },
+        {
+          "month": 202602,
+          "pop": 93.51
+        },
+        {
+          "month": 202603,
+          "pop": 94.02
+        },
+        {
+          "month": 202604,
+          "pop": 94.15
+        },
+        {
+          "month": 202605,
+          "pop": 94.33
+        },
+        {
+          "month": 202606,
+          "pop": 96.51
+        }
+      ]
+    },
+    {
+      "package": "rust",
+      "slope": 0.7707,
+      "r_squared": 0.9181,
+      "first_pop": 33.44,
+      "last_pop": 38.78,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 33.44
+        },
+        {
+          "month": 202601,
+          "pop": 34.62
+        },
+        {
+          "month": 202602,
+          "pop": 36.03
+        },
+        {
+          "month": 202603,
+          "pop": 35.7
+        },
+        {
+          "month": 202604,
+          "pop": 36.13
+        },
+        {
+          "month": 202605,
+          "pop": 37.35
+        },
+        {
+          "month": 202606,
+          "pop": 38.78
+        }
+      ]
+    },
+    {
+      "package": "rustup",
+      "slope": 0.4361,
+      "r_squared": 0.893,
+      "first_pop": 24.4,
+      "last_pop": 27.61,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 24.4
+        },
+        {
+          "month": 202601,
+          "pop": 25.47
+        },
+        {
+          "month": 202602,
+          "pop": 25.72
+        },
+        {
+          "month": 202603,
+          "pop": 25.58
+        },
+        {
+          "month": 202604,
+          "pop": 26.24
+        },
+        {
+          "month": 202605,
+          "pop": 26.5
+        },
+        {
+          "month": 202606,
+          "pop": 27.61
+        }
+      ]
+    },
+    {
+      "package": "go",
+      "slope": 0.3,
+      "r_squared": 0.3741,
+      "first_pop": 57.33,
+      "last_pop": 60.65,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 57.33
+        },
+        {
+          "month": 202601,
+          "pop": 58.84
+        },
+        {
+          "month": 202602,
+          "pop": 58.54
+        },
+        {
+          "month": 202603,
+          "pop": 58.04
+        },
+        {
+          "month": 202604,
+          "pop": 57.86
+        },
+        {
+          "month": 202605,
+          "pop": 58.4
+        },
+        {
+          "month": 202606,
+          "pop": 60.65
+        }
+      ]
+    },
+    {
+      "package": "vala",
+      "slope": 0.2654,
+      "r_squared": 0.7443,
+      "first_pop": 22.95,
+      "last_pop": 24.56,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 22.95
+        },
+        {
+          "month": 202601,
+          "pop": 23.13
+        },
+        {
+          "month": 202602,
+          "pop": 24.11
+        },
+        {
+          "month": 202603,
+          "pop": 24.29
+        },
+        {
+          "month": 202604,
+          "pop": 24.59
+        },
+        {
+          "month": 202605,
+          "pop": 24.19
+        },
+        {
+          "month": 202606,
+          "pop": 24.56
+        }
+      ]
+    },
+    {
+      "package": "zig",
+      "slope": 0.215,
+      "r_squared": 0.8878,
+      "first_pop": 6.37,
+      "last_pop": 7.96,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 6.37
+        },
+        {
+          "month": 202601,
+          "pop": 6.97
+        },
+        {
+          "month": 202602,
+          "pop": 6.98
+        },
+        {
+          "month": 202603,
+          "pop": 6.98
+        },
+        {
+          "month": 202604,
+          "pop": 7.29
+        },
+        {
+          "month": 202605,
+          "pop": 7.44
+        },
+        {
+          "month": 202606,
+          "pop": 7.96
+        }
+      ]
+    },
+    {
+      "package": "nim",
+      "slope": -0.0475,
+      "r_squared": 0.492,
+      "first_pop": 2.9,
+      "last_pop": 2.79,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 2.9
+        },
+        {
+          "month": 202601,
+          "pop": 3.12
+        },
+        {
+          "month": 202602,
+          "pop": 2.87
+        },
+        {
+          "month": 202603,
+          "pop": 2.75
+        },
+        {
+          "month": 202604,
+          "pop": 2.79
+        },
+        {
+          "month": 202605,
+          "pop": 2.66
+        },
+        {
+          "month": 202606,
+          "pop": 2.79
+        }
+      ]
+    },
+    {
+      "package": "ghc",
+      "slope": -0.0911,
+      "r_squared": 0.2708,
+      "first_pop": 7.79,
+      "last_pop": 7.56,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 7.79
+        },
+        {
+          "month": 202601,
+          "pop": 7.97
+        },
+        {
+          "month": 202602,
+          "pop": 7.45
+        },
+        {
+          "month": 202603,
+          "pop": 7
+        },
+        {
+          "month": 202604,
+          "pop": 6.97
+        },
+        {
+          "month": 202605,
+          "pop": 7.28
+        },
+        {
+          "month": 202606,
+          "pop": 7.56
+        }
+      ]
+    },
+    {
+      "package": "ocaml",
+      "slope": -0.1539,
+      "r_squared": 0.5367,
+      "first_pop": 7.46,
+      "last_pop": 6.8,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 7.46
+        },
+        {
+          "month": 202601,
+          "pop": 7.52
+        },
+        {
+          "month": 202602,
+          "pop": 6.8
+        },
+        {
+          "month": 202603,
+          "pop": 6.51
+        },
+        {
+          "month": 202604,
+          "pop": 6.39
+        },
+        {
+          "month": 202605,
+          "pop": 6.56
+        },
+        {
+          "month": 202606,
+          "pop": 6.8
+        }
+      ]
+    }
+  ],
+  "Terminal Emulators": [
+    {
+      "package": "kitty",
+      "slope": 1.4218,
+      "r_squared": 0.9359,
+      "first_pop": 24.88,
+      "last_pop": 32.92,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 24.88
+        },
+        {
+          "month": 202601,
+          "pop": 25.89
+        },
+        {
+          "month": 202602,
+          "pop": 29.03
+        },
+        {
+          "month": 202603,
+          "pop": 30.34
+        },
+        {
+          "month": 202604,
+          "pop": 31.88
+        },
+        {
+          "month": 202605,
+          "pop": 32.31
+        },
+        {
+          "month": 202606,
+          "pop": 32.92
+        }
+      ]
+    },
+    {
+      "package": "foot",
+      "slope": 1.2925,
+      "r_squared": 0.9295,
+      "first_pop": 9.55,
+      "last_pop": 16.8,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.55
+        },
+        {
+          "month": 202601,
+          "pop": 10.42
+        },
+        {
+          "month": 202602,
+          "pop": 13.12
+        },
+        {
+          "month": 202603,
+          "pop": 14.58
+        },
+        {
+          "month": 202604,
+          "pop": 16.08
+        },
+        {
+          "month": 202605,
+          "pop": 16.16
+        },
+        {
+          "month": 202606,
+          "pop": 16.8
+        }
+      ]
+    },
+    {
+      "package": "konsole",
+      "slope": 0.8264,
+      "r_squared": 0.9356,
+      "first_pop": 34.46,
+      "last_pop": 39.07,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 34.46
+        },
+        {
+          "month": 202601,
+          "pop": 34.21
+        },
+        {
+          "month": 202602,
+          "pop": 36.53
+        },
+        {
+          "month": 202603,
+          "pop": 36.54
+        },
+        {
+          "month": 202604,
+          "pop": 37.24
+        },
+        {
+          "month": 202605,
+          "pop": 38.51
+        },
+        {
+          "month": 202606,
+          "pop": 39.07
+        }
+      ]
+    },
+    {
+      "package": "alacritty",
+      "slope": 0.51,
+      "r_squared": 0.9749,
+      "first_pop": 24.65,
+      "last_pop": 27.79,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 24.65
+        },
+        {
+          "month": 202601,
+          "pop": 24.92
+        },
+        {
+          "month": 202602,
+          "pop": 25.75
+        },
+        {
+          "month": 202603,
+          "pop": 25.85
+        },
+        {
+          "month": 202604,
+          "pop": 26.39
+        },
+        {
+          "month": 202605,
+          "pop": 27.03
+        },
+        {
+          "month": 202606,
+          "pop": 27.79
+        }
+      ]
+    },
+    {
+      "package": "ghostty",
+      "slope": 0.4164,
+      "r_squared": 0.9162,
+      "first_pop": 9.18,
+      "last_pop": 12.06,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.18
+        },
+        {
+          "month": 202601,
+          "pop": 9.98
+        },
+        {
+          "month": 202602,
+          "pop": 10.57
+        },
+        {
+          "month": 202603,
+          "pop": 10.24
+        },
+        {
+          "month": 202604,
+          "pop": 10.81
+        },
+        {
+          "month": 202605,
+          "pop": 11.37
+        },
+        {
+          "month": 202606,
+          "pop": 12.06
+        }
+      ]
+    },
+    {
+      "package": "yakuake",
+      "slope": 0.1225,
+      "r_squared": 0.462,
+      "first_pop": 14.72,
+      "last_pop": 15.12,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 14.72
+        },
+        {
+          "month": 202601,
+          "pop": 13.91
+        },
+        {
+          "month": 202602,
+          "pop": 14.77
+        },
+        {
+          "month": 202603,
+          "pop": 14.79
+        },
+        {
+          "month": 202604,
+          "pop": 14.88
+        },
+        {
+          "month": 202605,
+          "pop": 14.97
+        },
+        {
+          "month": 202606,
+          "pop": 15.12
+        }
+      ]
+    },
+    {
+      "package": "ptyxis",
+      "slope": 0.0182,
+      "r_squared": 0.2599,
+      "first_pop": 1.13,
+      "last_pop": 1.29,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.13
+        },
+        {
+          "month": 202601,
+          "pop": 1.09
+        },
+        {
+          "month": 202602,
+          "pop": 1.29
+        },
+        {
+          "month": 202603,
+          "pop": 1.22
+        },
+        {
+          "month": 202604,
+          "pop": 1.16
+        },
+        {
+          "month": 202605,
+          "pop": 1.17
+        },
+        {
+          "month": 202606,
+          "pop": 1.29
+        }
+      ]
+    },
+    {
+      "package": "gnome-console",
+      "slope": -0.0004,
+      "r_squared": 0.0,
+      "first_pop": 9.65,
+      "last_pop": 9.4,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 9.65
+        },
+        {
+          "month": 202601,
+          "pop": 8.83
+        },
+        {
+          "month": 202602,
+          "pop": 9.59
+        },
+        {
+          "month": 202603,
+          "pop": 9.49
+        },
+        {
+          "month": 202604,
+          "pop": 9.47
+        },
+        {
+          "month": 202605,
+          "pop": 9.26
+        },
+        {
+          "month": 202606,
+          "pop": 9.4
+        }
+      ]
+    },
+    {
+      "package": "rio",
+      "slope": -0.0071,
+      "r_squared": 0.0574,
+      "first_pop": 0.94,
+      "last_pop": 0.96,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.94
+        },
+        {
+          "month": 202601,
+          "pop": 0.87
+        },
+        {
+          "month": 202602,
+          "pop": 0.97
+        },
+        {
+          "month": 202603,
+          "pop": 0.93
+        },
+        {
+          "month": 202604,
+          "pop": 0.83
+        },
+        {
+          "month": 202605,
+          "pop": 0.81
+        },
+        {
+          "month": 202606,
+          "pop": 0.96
+        }
+      ]
+    },
+    {
+      "package": "contour",
+      "slope": -0.0121,
+      "r_squared": 0.4176,
+      "first_pop": 0.5,
+      "last_pop": 0.48,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.5
+        },
+        {
+          "month": 202601,
+          "pop": 0.53
+        },
+        {
+          "month": 202602,
+          "pop": 0.49
+        },
+        {
+          "month": 202603,
+          "pop": 0.44
+        },
+        {
+          "month": 202604,
+          "pop": 0.45
+        },
+        {
+          "month": 202605,
+          "pop": 0.41
+        },
+        {
+          "month": 202606,
+          "pop": 0.48
+        }
+      ]
+    },
+    {
+      "package": "mate-terminal",
+      "slope": -0.0479,
+      "r_squared": 0.53,
+      "first_pop": 1.4,
+      "last_pop": 1.25,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.4
+        },
+        {
+          "month": 202601,
+          "pop": 1.42
+        },
+        {
+          "month": 202602,
+          "pop": 1.23
+        },
+        {
+          "month": 202603,
+          "pop": 1.2
+        },
+        {
+          "month": 202604,
+          "pop": 1.18
+        },
+        {
+          "month": 202605,
+          "pop": 1
+        },
+        {
+          "month": 202606,
+          "pop": 1.25
+        }
+      ]
+    },
+    {
+      "package": "xfce4-terminal",
+      "slope": -0.1093,
+      "r_squared": 0.4488,
+      "first_pop": 11.89,
+      "last_pop": 11.2,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 11.89
+        },
+        {
+          "month": 202601,
+          "pop": 11.24
+        },
+        {
+          "month": 202602,
+          "pop": 11.06
+        },
+        {
+          "month": 202603,
+          "pop": 11.07
+        },
+        {
+          "month": 202604,
+          "pop": 10.87
+        },
+        {
+          "month": 202605,
+          "pop": 10.84
+        },
+        {
+          "month": 202606,
+          "pop": 11.2
+        }
+      ]
+    },
+    {
+      "package": "wezterm",
+      "slope": -0.1125,
+      "r_squared": 0.7365,
+      "first_pop": 4.74,
+      "last_pop": 4.28,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 4.74
+        },
+        {
+          "month": 202601,
+          "pop": 4.81
+        },
+        {
+          "month": 202602,
+          "pop": 4.41
+        },
+        {
+          "month": 202603,
+          "pop": 4.34
+        },
+        {
+          "month": 202604,
+          "pop": 4.26
+        },
+        {
+          "month": 202605,
+          "pop": 4
+        },
+        {
+          "month": 202606,
+          "pop": 4.28
+        }
+      ]
+    },
+    {
+      "package": "lxterminal",
+      "slope": -0.1204,
+      "r_squared": 0.8967,
+      "first_pop": 3.12,
+      "last_pop": 2.39,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 3.12
+        },
+        {
+          "month": 202601,
+          "pop": 2.97
+        },
+        {
+          "month": 202602,
+          "pop": 2.73
+        },
+        {
+          "month": 202603,
+          "pop": 2.52
+        },
+        {
+          "month": 202604,
+          "pop": 2.53
+        },
+        {
+          "month": 202605,
+          "pop": 2.48
+        },
+        {
+          "month": 202606,
+          "pop": 2.39
+        }
+      ]
+    },
+    {
+      "package": "terminator",
+      "slope": -0.1868,
+      "r_squared": 0.8707,
+      "first_pop": 5.08,
+      "last_pop": 4.16,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 5.08
+        },
+        {
+          "month": 202601,
+          "pop": 4.93
+        },
+        {
+          "month": 202602,
+          "pop": 4.55
+        },
+        {
+          "month": 202603,
+          "pop": 4.53
+        },
+        {
+          "month": 202604,
+          "pop": 4.18
+        },
+        {
+          "month": 202605,
+          "pop": 3.88
+        },
+        {
+          "month": 202606,
+          "pop": 4.16
+        }
+      ]
+    },
+    {
+      "package": "rxvt-unicode",
+      "slope": -0.2711,
+      "r_squared": 0.8692,
+      "first_pop": 7.38,
+      "last_pop": 5.74,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 7.38
+        },
+        {
+          "month": 202601,
+          "pop": 6.91
+        },
+        {
+          "month": 202602,
+          "pop": 6.24
+        },
+        {
+          "month": 202603,
+          "pop": 6.11
+        },
+        {
+          "month": 202604,
+          "pop": 5.87
+        },
+        {
+          "month": 202605,
+          "pop": 5.76
+        },
+        {
+          "month": 202606,
+          "pop": 5.74
+        }
+      ]
+    },
+    {
+      "package": "gnome-terminal",
+      "slope": -0.3736,
+      "r_squared": 0.7929,
+      "first_pop": 12.69,
+      "last_pop": 10.61,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 12.69
+        },
+        {
+          "month": 202601,
+          "pop": 11.79
+        },
+        {
+          "month": 202602,
+          "pop": 11.25
+        },
+        {
+          "month": 202603,
+          "pop": 10.82
+        },
+        {
+          "month": 202604,
+          "pop": 10.23
+        },
+        {
+          "month": 202605,
+          "pop": 10.19
+        },
+        {
+          "month": 202606,
+          "pop": 10.61
+        }
+      ]
+    },
+    {
+      "package": "xterm",
+      "slope": -0.5057,
+      "r_squared": 0.6369,
+      "first_pop": 31.44,
+      "last_pop": 29.02,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 31.44
+        },
+        {
+          "month": 202601,
+          "pop": 31.14
+        },
+        {
+          "month": 202602,
+          "pop": 29.12
+        },
+        {
+          "month": 202603,
+          "pop": 28.44
+        },
+        {
+          "month": 202604,
+          "pop": 28.28
+        },
+        {
+          "month": 202605,
+          "pop": 28.11
+        },
+        {
+          "month": 202606,
+          "pop": 29.02
+        }
+      ]
+    }
+  ],
+  "Window Managers": [
+    {
+      "package": "hyprland",
+      "slope": 1.4386,
+      "r_squared": 0.9093,
+      "first_pop": 13.97,
+      "last_pop": 21.75,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 13.97
+        },
+        {
+          "month": 202601,
+          "pop": 14.84
+        },
+        {
+          "month": 202602,
+          "pop": 18.22
+        },
+        {
+          "month": 202603,
+          "pop": 19.58
+        },
+        {
+          "month": 202604,
+          "pop": 21.3
+        },
+        {
+          "month": 202605,
+          "pop": 21.77
+        },
+        {
+          "month": 202606,
+          "pop": 21.75
+        }
+      ]
+    },
+    {
+      "package": "niri",
+      "slope": 0.5721,
+      "r_squared": 0.9877,
+      "first_pop": 4.54,
+      "last_pop": 7.93,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 4.54
+        },
+        {
+          "month": 202601,
+          "pop": 5.07
+        },
+        {
+          "month": 202602,
+          "pop": 6.03
+        },
+        {
+          "month": 202603,
+          "pop": 6.29
+        },
+        {
+          "month": 202604,
+          "pop": 6.96
+        },
+        {
+          "month": 202605,
+          "pop": 7.53
+        },
+        {
+          "month": 202606,
+          "pop": 7.93
+        }
+      ]
+    },
+    {
+      "package": "labwc",
+      "slope": 0.13,
+      "r_squared": 0.8726,
+      "first_pop": 1.83,
+      "last_pop": 2.63,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.83
+        },
+        {
+          "month": 202601,
+          "pop": 1.95
+        },
+        {
+          "month": 202602,
+          "pop": 2.36
+        },
+        {
+          "month": 202603,
+          "pop": 2.42
+        },
+        {
+          "month": 202604,
+          "pop": 2.44
+        },
+        {
+          "month": 202605,
+          "pop": 2.53
+        },
+        {
+          "month": 202606,
+          "pop": 2.63
+        }
+      ]
+    },
+    {
+      "package": "sway",
+      "slope": 0.0286,
+      "r_squared": 0.0153,
+      "first_pop": 12.44,
+      "last_pop": 12.74,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 12.44
+        },
+        {
+          "month": 202601,
+          "pop": 11.95
+        },
+        {
+          "month": 202602,
+          "pop": 11.91
+        },
+        {
+          "month": 202603,
+          "pop": 11.49
+        },
+        {
+          "month": 202604,
+          "pop": 11.33
+        },
+        {
+          "month": 202605,
+          "pop": 12.19
+        },
+        {
+          "month": 202606,
+          "pop": 12.74
+        }
+      ]
+    },
+    {
+      "package": "windowmaker",
+      "slope": 0.0193,
+      "r_squared": 0.3924,
+      "first_pop": 0.27,
+      "last_pop": 0.37,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.27
+        },
+        {
+          "month": 202601,
+          "pop": 0.27
+        },
+        {
+          "month": 202602,
+          "pop": 0.23
+        },
+        {
+          "month": 202603,
+          "pop": 0.18
+        },
+        {
+          "month": 202604,
+          "pop": 0.31
+        },
+        {
+          "month": 202605,
+          "pop": 0.35
+        },
+        {
+          "month": 202606,
+          "pop": 0.37
+        }
+      ]
+    },
+    {
+      "package": "bspwm",
+      "slope": 0.0179,
+      "r_squared": 0.3125,
+      "first_pop": 1.36,
+      "last_pop": 1.42,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.36
+        },
+        {
+          "month": 202601,
+          "pop": 1.23
+        },
+        {
+          "month": 202602,
+          "pop": 1.39
+        },
+        {
+          "month": 202603,
+          "pop": 1.42
+        },
+        {
+          "month": 202604,
+          "pop": 1.43
+        },
+        {
+          "month": 202605,
+          "pop": 1.37
+        },
+        {
+          "month": 202606,
+          "pop": 1.42
+        }
+      ]
+    },
+    {
+      "package": "fvwm3",
+      "slope": 0.0068,
+      "r_squared": 0.235,
+      "first_pop": 0.1,
+      "last_pop": 0.16,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.1
+        },
+        {
+          "month": 202601,
+          "pop": 0.13
+        },
+        {
+          "month": 202602,
+          "pop": 0.09
+        },
+        {
+          "month": 202603,
+          "pop": 0.07
+        },
+        {
+          "month": 202604,
+          "pop": 0.1
+        },
+        {
+          "month": 202605,
+          "pop": 0.13
+        },
+        {
+          "month": 202606,
+          "pop": 0.16
+        }
+      ]
+    },
+    {
+      "package": "ctwm",
+      "slope": 0.0061,
+      "r_squared": 0.1953,
+      "first_pop": 0.1,
+      "last_pop": 0.15,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.1
+        },
+        {
+          "month": 202601,
+          "pop": 0.18
+        },
+        {
+          "month": 202602,
+          "pop": 0.11
+        },
+        {
+          "month": 202603,
+          "pop": 0.13
+        },
+        {
+          "month": 202604,
+          "pop": 0.15
+        },
+        {
+          "month": 202605,
+          "pop": 0.17
+        },
+        {
+          "month": 202606,
+          "pop": 0.15
+        }
+      ]
+    },
+    {
+      "package": "notion",
+      "slope": 0.0054,
+      "r_squared": 0.0987,
+      "first_pop": 0.33,
+      "last_pop": 0.35,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.33
+        },
+        {
+          "month": 202601,
+          "pop": 0.27
+        },
+        {
+          "month": 202602,
+          "pop": 0.25
+        },
+        {
+          "month": 202603,
+          "pop": 0.26
+        },
+        {
+          "month": 202604,
+          "pop": 0.3
+        },
+        {
+          "month": 202605,
+          "pop": 0.29
+        },
+        {
+          "month": 202606,
+          "pop": 0.35
+        }
+      ]
+    },
+    {
+      "package": "mangowc",
+      "slope": 0.0039,
+      "r_squared": 0.0223,
+      "first_pop": 0.01,
+      "last_pop": 0.06,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.01
+        },
+        {
+          "month": 202601,
+          "pop": 0.07
+        },
+        {
+          "month": 202602,
+          "pop": 0.17
+        },
+        {
+          "month": 202603,
+          "pop": 0.16
+        },
+        {
+          "month": 202604,
+          "pop": 0.11
+        },
+        {
+          "month": 202605,
+          "pop": 0.08
+        },
+        {
+          "month": 202606,
+          "pop": 0.06
+        }
+      ]
+    },
+    {
+      "package": "stumpwm",
+      "slope": 0.0029,
+      "r_squared": 0.1951,
+      "first_pop": 0.08,
+      "last_pop": 0.11,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.08
+        },
+        {
+          "month": 202601,
+          "pop": 0.09
+        },
+        {
+          "month": 202602,
+          "pop": 0.08
+        },
+        {
+          "month": 202603,
+          "pop": 0.07
+        },
+        {
+          "month": 202604,
+          "pop": 0.07
+        },
+        {
+          "month": 202605,
+          "pop": 0.09
+        },
+        {
+          "month": 202606,
+          "pop": 0.11
+        }
+      ]
+    },
+    {
+      "package": "jwm",
+      "slope": 0.0025,
+      "r_squared": 0.1976,
+      "first_pop": 0.15,
+      "last_pop": 0.18,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.15
+        },
+        {
+          "month": 202601,
+          "pop": 0.16
+        },
+        {
+          "month": 202602,
+          "pop": 0.15
+        },
+        {
+          "month": 202603,
+          "pop": 0.17
+        },
+        {
+          "month": 202604,
+          "pop": 0.15
+        },
+        {
+          "month": 202605,
+          "pop": 0.15
+        },
+        {
+          "month": 202606,
+          "pop": 0.18
+        }
+      ]
+    },
+    {
+      "package": "wayfire",
+      "slope": 0.0021,
+      "r_squared": 0.0433,
+      "first_pop": 0.53,
+      "last_pop": 0.57,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.53
+        },
+        {
+          "month": 202601,
+          "pop": 0.58
+        },
+        {
+          "month": 202602,
+          "pop": 0.52
+        },
+        {
+          "month": 202603,
+          "pop": 0.53
+        },
+        {
+          "month": 202604,
+          "pop": 0.54
+        },
+        {
+          "month": 202605,
+          "pop": 0.54
+        },
+        {
+          "month": 202606,
+          "pop": 0.57
+        }
+      ]
+    },
+    {
+      "package": "cwm",
+      "slope": -0.0011,
+      "r_squared": 0.0137,
+      "first_pop": 0.1,
+      "last_pop": 0.1,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.1
+        },
+        {
+          "month": 202601,
+          "pop": 0.09
+        },
+        {
+          "month": 202602,
+          "pop": 0.05
+        },
+        {
+          "month": 202603,
+          "pop": 0.07
+        },
+        {
+          "month": 202604,
+          "pop": 0.06
+        },
+        {
+          "month": 202605,
+          "pop": 0.07
+        },
+        {
+          "month": 202606,
+          "pop": 0.1
+        }
+      ]
+    },
+    {
+      "package": "herbstluftwm",
+      "slope": -0.0025,
+      "r_squared": 0.0422,
+      "first_pop": 0.41,
+      "last_pop": 0.38,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.41
+        },
+        {
+          "month": 202601,
+          "pop": 0.35
+        },
+        {
+          "month": 202602,
+          "pop": 0.35
+        },
+        {
+          "month": 202603,
+          "pop": 0.35
+        },
+        {
+          "month": 202604,
+          "pop": 0.33
+        },
+        {
+          "month": 202605,
+          "pop": 0.37
+        },
+        {
+          "month": 202606,
+          "pop": 0.38
+        }
+      ]
+    },
+    {
+      "package": "blackbox",
+      "slope": -0.0054,
+      "r_squared": 0.1413,
+      "first_pop": 0.4,
+      "last_pop": 0.41,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.4
+        },
+        {
+          "month": 202601,
+          "pop": 0.44
+        },
+        {
+          "month": 202602,
+          "pop": 0.38
+        },
+        {
+          "month": 202603,
+          "pop": 0.36
+        },
+        {
+          "month": 202604,
+          "pop": 0.38
+        },
+        {
+          "month": 202605,
+          "pop": 0.35
+        },
+        {
+          "month": 202606,
+          "pop": 0.41
+        }
+      ]
+    },
+    {
+      "package": "dwm",
+      "slope": -0.0093,
+      "r_squared": 0.1124,
+      "first_pop": 0.52,
+      "last_pop": 0.4,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.52
+        },
+        {
+          "month": 202601,
+          "pop": 0.33
+        },
+        {
+          "month": 202602,
+          "pop": 0.45
+        },
+        {
+          "month": 202603,
+          "pop": 0.38
+        },
+        {
+          "month": 202604,
+          "pop": 0.39
+        },
+        {
+          "month": 202605,
+          "pop": 0.41
+        },
+        {
+          "month": 202606,
+          "pop": 0.4
+        }
+      ]
+    },
+    {
+      "package": "ratpoison",
+      "slope": -0.0139,
+      "r_squared": 0.7341,
+      "first_pop": 0.29,
+      "last_pop": 0.21,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.29
+        },
+        {
+          "month": 202601,
+          "pop": 0.25
+        },
+        {
+          "month": 202602,
+          "pop": 0.25
+        },
+        {
+          "month": 202603,
+          "pop": 0.27
+        },
+        {
+          "month": 202604,
+          "pop": 0.22
+        },
+        {
+          "month": 202605,
+          "pop": 0.19
+        },
+        {
+          "month": 202606,
+          "pop": 0.21
+        }
+      ]
+    },
+    {
+      "package": "pekwm",
+      "slope": -0.0189,
+      "r_squared": 0.949,
+      "first_pop": 0.33,
+      "last_pop": 0.22,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.33
+        },
+        {
+          "month": 202601,
+          "pop": 0.3
+        },
+        {
+          "month": 202602,
+          "pop": 0.31
+        },
+        {
+          "month": 202603,
+          "pop": 0.28
+        },
+        {
+          "month": 202604,
+          "pop": 0.25
+        },
+        {
+          "month": 202605,
+          "pop": 0.23
+        },
+        {
+          "month": 202606,
+          "pop": 0.22
+        }
+      ]
+    },
+    {
+      "package": "spectrwm",
+      "slope": -0.02,
+      "r_squared": 0.6829,
+      "first_pop": 0.32,
+      "last_pop": 0.19,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.32
+        },
+        {
+          "month": 202601,
+          "pop": 0.26
+        },
+        {
+          "month": 202602,
+          "pop": 0.19
+        },
+        {
+          "month": 202603,
+          "pop": 0.21
+        },
+        {
+          "month": 202604,
+          "pop": 0.2
+        },
+        {
+          "month": 202605,
+          "pop": 0.17
+        },
+        {
+          "month": 202606,
+          "pop": 0.19
+        }
+      ]
+    },
+    {
+      "package": "qtile",
+      "slope": -0.0257,
+      "r_squared": 0.6391,
+      "first_pop": 1.37,
+      "last_pop": 1.22,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.37
+        },
+        {
+          "month": 202601,
+          "pop": 1.29
+        },
+        {
+          "month": 202602,
+          "pop": 1.3
+        },
+        {
+          "month": 202603,
+          "pop": 1.18
+        },
+        {
+          "month": 202604,
+          "pop": 1.25
+        },
+        {
+          "month": 202605,
+          "pop": 1.18
+        },
+        {
+          "month": 202606,
+          "pop": 1.22
+        }
+      ]
+    },
+    {
+      "package": "icewm",
+      "slope": -0.0368,
+      "r_squared": 0.465,
+      "first_pop": 1.07,
+      "last_pop": 0.98,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.07
+        },
+        {
+          "month": 202601,
+          "pop": 1.2
+        },
+        {
+          "month": 202602,
+          "pop": 1.01
+        },
+        {
+          "month": 202603,
+          "pop": 0.89
+        },
+        {
+          "month": 202604,
+          "pop": 0.93
+        },
+        {
+          "month": 202605,
+          "pop": 0.86
+        },
+        {
+          "month": 202606,
+          "pop": 0.98
+        }
+      ]
+    },
+    {
+      "package": "xmonad",
+      "slope": -0.0393,
+      "r_squared": 0.7432,
+      "first_pop": 1.04,
+      "last_pop": 0.87,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.04
+        },
+        {
+          "month": 202601,
+          "pop": 1.06
+        },
+        {
+          "month": 202602,
+          "pop": 0.93
+        },
+        {
+          "month": 202603,
+          "pop": 0.86
+        },
+        {
+          "month": 202604,
+          "pop": 0.86
+        },
+        {
+          "month": 202605,
+          "pop": 0.8
+        },
+        {
+          "month": 202606,
+          "pop": 0.87
+        }
+      ]
+    },
+    {
+      "package": "fluxbox",
+      "slope": -0.0607,
+      "r_squared": 0.6738,
+      "first_pop": 1.8,
+      "last_pop": 1.58,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 1.8
+        },
+        {
+          "month": 202601,
+          "pop": 1.84
+        },
+        {
+          "month": 202602,
+          "pop": 1.82
+        },
+        {
+          "month": 202603,
+          "pop": 1.57
+        },
+        {
+          "month": 202604,
+          "pop": 1.48
+        },
+        {
+          "month": 202605,
+          "pop": 1.49
+        },
+        {
+          "month": 202606,
+          "pop": 1.58
+        }
+      ]
+    },
+    {
+      "package": "awesome",
+      "slope": -0.1039,
+      "r_squared": 0.6335,
+      "first_pop": 3.12,
+      "last_pop": 2.72,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 3.12
+        },
+        {
+          "month": 202601,
+          "pop": 3.24
+        },
+        {
+          "month": 202602,
+          "pop": 2.83
+        },
+        {
+          "month": 202603,
+          "pop": 2.59
+        },
+        {
+          "month": 202604,
+          "pop": 2.6
+        },
+        {
+          "month": 202605,
+          "pop": 2.5
+        },
+        {
+          "month": 202606,
+          "pop": 2.72
+        }
+      ]
+    },
+    {
+      "package": "river",
+      "slope": -0.1043,
+      "r_squared": 0.5131,
+      "first_pop": 0.88,
+      "last_pop": 0.45,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 0.88
+        },
+        {
+          "month": 202601,
+          "pop": 0.98
+        },
+        {
+          "month": 202602,
+          "pop": 0.9
+        },
+        {
+          "month": 202603,
+          "pop": 0.18
+        },
+        {
+          "month": 202604,
+          "pop": 0.37
+        },
+        {
+          "month": 202605,
+          "pop": 0.43
+        },
+        {
+          "month": 202606,
+          "pop": 0.45
+        }
+      ]
+    },
+    {
+      "package": "weston",
+      "slope": -0.1204,
+      "r_squared": 0.1883,
+      "first_pop": 10.4,
+      "last_pop": 10.14,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 10.4
+        },
+        {
+          "month": 202601,
+          "pop": 10.76
+        },
+        {
+          "month": 202602,
+          "pop": 9.48
+        },
+        {
+          "month": 202603,
+          "pop": 9.2
+        },
+        {
+          "month": 202604,
+          "pop": 9.31
+        },
+        {
+          "month": 202605,
+          "pop": 9.55
+        },
+        {
+          "month": 202606,
+          "pop": 10.14
+        }
+      ]
+    },
+    {
+      "package": "xorg-twm",
+      "slope": -0.1779,
+      "r_squared": 0.8221,
+      "first_pop": 5.96,
+      "last_pop": 4.83,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 5.96
+        },
+        {
+          "month": 202601,
+          "pop": 5.54
+        },
+        {
+          "month": 202602,
+          "pop": 5.14
+        },
+        {
+          "month": 202603,
+          "pop": 4.96
+        },
+        {
+          "month": 202604,
+          "pop": 5.03
+        },
+        {
+          "month": 202605,
+          "pop": 4.8
+        },
+        {
+          "month": 202606,
+          "pop": 4.83
+        }
+      ]
+    },
+    {
+      "package": "openbox",
+      "slope": -0.1911,
+      "r_squared": 0.7584,
+      "first_pop": 7.5,
+      "last_pop": 6.52,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 7.5
+        },
+        {
+          "month": 202601,
+          "pop": 7.37
+        },
+        {
+          "month": 202602,
+          "pop": 6.73
+        },
+        {
+          "month": 202603,
+          "pop": 6.49
+        },
+        {
+          "month": 202604,
+          "pop": 6.52
+        },
+        {
+          "month": 202605,
+          "pop": 6.27
+        },
+        {
+          "month": 202606,
+          "pop": 6.52
+        }
+      ]
+    },
+    {
+      "package": "i3-wm",
+      "slope": -0.2793,
+      "r_squared": 0.5545,
+      "first_pop": 12.49,
+      "last_pop": 11.04,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 12.49
+        },
+        {
+          "month": 202601,
+          "pop": 12.04
+        },
+        {
+          "month": 202602,
+          "pop": 10.98
+        },
+        {
+          "month": 202603,
+          "pop": 10.48
+        },
+        {
+          "month": 202604,
+          "pop": 10.41
+        },
+        {
+          "month": 202605,
+          "pop": 10.59
+        },
+        {
+          "month": 202606,
+          "pop": 11.04
+        }
+      ]
+    },
+    {
+      "package": "cage",
+      "slope": -0.2886,
+      "r_squared": 0.5951,
+      "first_pop": 7.33,
+      "last_pop": 6.16,
+      "points": 7,
+      "series": [
+        {
+          "month": 202512,
+          "pop": 7.33
+        },
+        {
+          "month": 202601,
+          "pop": 7.13
+        },
+        {
+          "month": 202602,
+          "pop": 6.28
+        },
+        {
+          "month": 202603,
+          "pop": 5.71
+        },
+        {
+          "month": 202604,
+          "pop": 5.33
+        },
+        {
+          "month": 202605,
+          "pop": 5.32
+        },
+        {
+          "month": 202606,
+          "pop": 6.16
+        }
+      ]
+    }
+  ]
+}

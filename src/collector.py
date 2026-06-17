@@ -1,104 +1,232 @@
 #!/usr/bin/env python3
 """Collect trending Linux package data from pkgstats.archlinux.de API.
 
-Calculates 6-month popularity trends using linear regression (least-squares slope)
-for each package in defined categories. Outputs categorized markdown + JSON.
+Uses AppStream XML data (/usr/share/swcatalog/xml/) to categorize packages
+by application type, plus extra curated categories for packages that AppStream
+doesn't cover (window managers, shells, terminal emulators, etc.).
+Fetches 6-month popularity trends via linear regression.
 """
 
+import gzip
 import json
 import os
 import statistics
-import sys
 import time
 import urllib.error
 import urllib.request
-from collections import OrderedDict
+from collections import OrderedDict, defaultdict
 from datetime import datetime, timezone
+from xml.etree import ElementTree as ET
 
-# Categories (mirrors pkgstats.archlinux.de fun categories)
-CATEGORIES = [
-    {
-        "name": "Browsers",
-        "packages": [
-            "angelfish", "brave-bin", "chromium", "dillo", "elinks", "eolie",
-            "epiphany", "falkon", "firefox", "firefox-developer-edition",
-            "google-chrome", "helium-browser-bin", "konqueror", "links", "lynx",
-            "netsurf", "nyxt", "opera", "qutebrowser", "torbrowser-launcher",
-            "vimb", "vivaldi", "w3m", "zen-browser-bin",
-        ],
-    },
-    {
-        "name": "Desktop Environments",
-        "packages": [
-            "budgie-desktop", "cinnamon", "cosmic-session", "cutefish-core",
-            "deepin-session", "enlightenment", "gnome-session", "lxde-common",
-            "lxqt-session", "mate-session-manager", "plasma-workspace",
-            "sugar", "ukui-session-manager", "xfce4-session",
-        ],
-    },
-    {
-        "name": "Editors",
-        "packages": [
-            "code", "e3", "ed", "emacs", "geany", "gedit", "gnome-text-editor",
-            "gobby", "helix", "kakoune", "kate", "leafpad", "micro", "mousepad",
-            "nano", "neovim", "notepadqq", "orbiton", "orbiton-nano", "scite",
-            "vi", "vim", "vis", "xed", "zed",
-        ],
-    },
-    {
-        "name": "File Managers",
-        "packages": [
-            "caja", "dolphin", "konqueror", "mc", "nautilus", "nemo",
-            "pcmanfm", "thunar",
-        ],
-    },
-    {
-        "name": "Instant Messaging Clients",
-        "packages": [
-            "caprine", "chatty", "deltachat-desktop", "dino", "discord",
-            "element-desktop", "finch", "fractal", "gajim", "gomuks",
-            "hexchat", "irssi", "jami-qt", "kaidan", "konversation", "kopete",
-            "kvirc", "mcabber", "neochat", "nheko", "pidgin", "polari",
-            "pork", "profanity", "psi", "senpai", "signal-desktop",
-            "telegram-desktop", "tiny", "toxic", "utox", "weechat",
-            "wire-desktop",
-        ],
-    },
-    {
-        "name": "Shells",
-        "packages": [
-            "bash", "dash", "dunesh", "elvish", "fish", "nushell", "oil",
-            "tcsh", "xonsh", "zsh",
-        ],
-    },
-    {
-        "name": "System Languages",
-        "packages": [
-            "clang", "gcc", "ghc", "go", "nim", "ocaml", "rust", "rustup",
-            "vala", "zig",
-        ],
-    },
-    {
-        "name": "Terminal Emulators",
-        "packages": [
-            "alacritty", "contour", "foot", "ghostty", "gnome-console",
-            "gnome-terminal", "kitty", "konsole", "lxterminal", "mate-terminal",
-            "ptyxis", "rio", "rxvt-unicode", "terminator", "wezterm",
-            "xfce4-terminal", "xterm", "yakuake",
-        ],
-    },
-    {
-        "name": "Window Managers",
-        "packages": [
-            "awesome", "blackbox", "bspwm", "cage", "ctwm", "cwm", "dwm",
-            "fluxbox", "fvwm3", "herbstluftwm", "hyprland", "i3-wm", "icewm",
-            "jwm", "labwc", "mangowc", "niri", "notion", "openbox", "pekwm",
-            "qtile", "ratpoison", "river", "spectrwm", "stumpwm", "sway",
-            "wayfire", "weston", "windowmaker", "xmonad", "xorg-twm",
-        ],
-    },
+# ── AppStream data paths ─────────────────────────────────────────────────────
+APPS_DIR = "/usr/share/swcatalog/xml"
+
+# Map AppStream categories -> display group names (Pamac-style)
+CATEGORY_GROUP_MAP = {
+    "AudioVideo": "Audio & Video", "Audio": "Audio & Video",
+    "Video": "Audio & Video", "Midi": "Audio & Video",
+    "Mixer": "Audio & Video", "Sequencer": "Audio & Video",
+    "Tuner": "Audio & Video", "TV": "Audio & Video",
+    "AudioVideoEditing": "Audio & Video", "DiscBurning": "Audio & Video",
+    "Player": "Audio & Video", "Recorder": "Audio & Video",
+    "Music": "Audio & Video",
+    "Graphics": "Graphics & Photo", "2DGraphics": "Graphics & Photo",
+    "3DGraphics": "Graphics & Photo", "Scanning": "Graphics & Photo",
+    "OCR": "Graphics & Photo", "Photography": "Graphics & Photo",
+    "Publishing": "Graphics & Photo", "VectorGraphics": "Graphics & Photo",
+    "ImageProcessing": "Graphics & Photo", "RasterGraphics": "Graphics & Photo",
+    "Office": "Productivity", "WordProcessor": "Productivity",
+    "Spreadsheet": "Productivity", "Presentation": "Productivity",
+    "Finance": "Productivity", "Accounting": "Productivity",
+    "ProjectManagement": "Productivity", "Database": "Productivity",
+    "ContactManagement": "Productivity", "Calendar": "Productivity",
+    "Calculator": "Productivity", "FlowChart": "Productivity",
+    "PIM": "Productivity", "Dictionary": "Productivity",
+    "Chart": "Productivity",
+    "Network": "Communication & News", "Chat": "Communication & News",
+    "Communication": "Communication & News", "Email": "Communication & News",
+    "Feed": "Communication & News", "FileTransfer": "Communication & News",
+    "InstantMessaging": "Communication & News",
+    "IRCClient": "Communication & News", "News": "Communication & News",
+    "Telephony": "Communication & News",
+    "VideoConference": "Communication & News",
+    "WebBrowser": "Communication & News", "Web": "Communication & News",
+    "Education": "Education & Science", "Science": "Education & Science",
+    "Art": "Education & Science", "Construction": "Education & Science",
+    "Languages": "Education & Science", "Literature": "Education & Science",
+    "Astronomy": "Education & Science", "Biology": "Education & Science",
+    "Chemistry": "Education & Science", "Physics": "Education & Science",
+    "Geology": "Education & Science", "Geography": "Education & Science",
+    "Electronics": "Education & Science", "Engineering": "Education & Science",
+    "MedicalSoftware": "Education & Science",
+    "NumericalAnalysis": "Education & Science",
+    "ComputerScience": "Education & Science",
+    "DataVisualization": "Education & Science", "Math": "Education & Science",
+    "Core": "Education & Science", "Building": "Education & Science",
+    "Sports": "Education & Science",
+    "Game": "Games", "ActionGame": "Games", "AdventureGame": "Games",
+    "Amusement": "Games", "ArcadeGame": "Games", "BlocksGame": "Games",
+    "BoardGame": "Games", "CardGame": "Games", "ChildrensGame": "Games",
+    "Emulator": "Games", "LogicGame": "Games", "RacingGame": "Games",
+    "RolePlaying": "Games", "Simulation": "Games", "SportsGame": "Games",
+    "StrategyGame": "Games",
+    "Utility": "Utilities", "Accessibility": "Utilities",
+    "AccessibilitySettings": "Utilities", "Archiving": "Utilities",
+    "Compression": "Utilities", "Clock": "Utilities",
+    "FileTools": "Utilities", "FileManager": "Utilities",
+    "Filesystem": "Utilities", "Monitor": "Utilities",
+    "System": "Utilities", "SystemSettings": "Utilities",
+    "Settings": "Utilities", "Security": "Utilities",
+    "TextTools": "Utilities", "TerminalEmulator": "Utilities",
+    "Appearance": "Utilities", "Screenshot": "Utilities",
+    "Printing": "Utilities", "PackageManager": "Utilities",
+    "HardwareSettings": "Utilities", "PowerManagement": "Utilities",
+    "RemoteAccess": "Utilities", "DesktopSettings": "Utilities",
+    "Theme": "Utilities", "Wallpaper": "Utilities",
+    "Development": "Development", "Debugger": "Development",
+    "IDE": "Development", "GUIDesigner": "Development",
+    "Profiling": "Development", "RevisionControl": "Development",
+    "WebDevelopment": "Development", "Building": "Development",
+    "Documentation": "Development", "Java": "Development",
+    "Python": "Development", "Haskell": "Development",
+    "GNOME": "Development", "GTK": "Development",
+    "Qt": "Development", "KDE": "Development",
+    "ConsoleOnly": "Development",
+    "Featured": "Featured",
+    "DesktopEnvironment": "Desktop Environments",
+    "Desktop": "Desktop Environments",
+    "WindowManager": "Window Managers",
+    "Shell": "Shells",
+}
+
+# Extra curated categories for packages AppStream doesn't cover well
+EXTRA_CATEGORIES = OrderedDict([
+    ("Browsers", [
+        "brave-bin", "chromium", "epiphany", "falkon", "firefox",
+        "firefox-developer-edition", "google-chrome", "konqueror",
+        "opera", "qutebrowser", "vivaldi", "zen-browser-bin",
+    ]),
+    ("Terminal Emulators", [
+        "alacritty", "contour", "foot", "ghostty", "gnome-console",
+        "gnome-terminal", "kitty", "konsole", "lxterminal", "mate-terminal",
+        "ptyxis", "rio", "rxvt-unicode", "terminator", "wezterm",
+        "xfce4-terminal", "xterm", "yakuake",
+    ]),
+    ("Window Managers", [
+        "awesome", "blackbox", "bspwm", "cage", "ctwm", "cwm", "dwm",
+        "fluxbox", "fvwm3", "herbstluftwm", "hyprland", "i3-wm", "icewm",
+        "jwm", "labwc", "mangowc", "niri", "notion", "openbox", "pekwm",
+        "qtile", "ratpoison", "river", "spectrwm", "stumpwm", "sway",
+        "wayfire", "weston", "windowmaker", "xmonad", "xorg-twm",
+    ]),
+    ("Desktop Environments", [
+        "budgie-desktop", "cinnamon", "cosmic-session", "cutefish-core",
+        "deepin-session", "enlightenment", "gnome-session", "lxde-common",
+        "lxqt-session", "mate-session-manager", "plasma-workspace",
+        "sugar", "ukui-session-manager", "xfce4-session",
+    ]),
+    ("Shells", [
+        "bash", "dash", "dunesh", "elvish", "fish", "nushell", "oil",
+        "tcsh", "xonsh", "zsh",
+    ]),
+    ("Editors", [
+        "code", "e3", "ed", "emacs", "geany", "gedit", "gnome-text-editor",
+        "gobby", "helix", "kakoune", "kate", "leafpad", "micro", "mousepad",
+        "nano", "neovim", "notepadqq", "orbiton", "orbiton-nano", "scite",
+        "vi", "vim", "vis", "xed", "zed",
+    ]),
+    ("File Managers", [
+        "caja", "dolphin", "konqueror", "mc", "nautilus", "nemo",
+        "pcmanfm", "thunar",
+    ]),
+    ("Instant Messaging", [
+        "caprine", "chatty", "deltachat-desktop", "dino", "discord",
+        "element-desktop", "finch", "fractal", "gajim", "gomuks",
+        "hexchat", "irssi", "jami-qt", "kaidan", "konversation", "kopete",
+        "kvirc", "mcabber", "neochat", "nheko", "pidgin", "polari",
+        "pork", "profanity", "psi", "senpai", "signal-desktop",
+        "telegram-desktop", "tiny", "toxic", "utox", "weechat",
+        "wire-desktop",
+    ]),
+    ("System Languages", [
+        "clang", "gcc", "ghc", "go", "nim", "ocaml", "rust", "rustup",
+        "vala", "zig",
+    ]),
+])
+
+# Output order for AppStream groups
+GROUP_ORDER = [
+    "Audio & Video", "Graphics & Photo", "Productivity",
+    "Communication & News", "Education & Science", "Games",
+    "Utilities", "Development",
 ]
 
+
+# ── AppStream Parsing ─────────────────────────────────────────────────────────
+
+def parse_appstream():
+    """Parse AppStream XML files and return OrderedDict of {group: [pkgnames]}."""
+    group_pkgs = defaultdict(set)  # group -> set of pkgnames
+
+    for fname in os.listdir(APPS_DIR):
+        if not fname.endswith(".xml.gz"):
+            continue
+        path = os.path.join(APPS_DIR, fname)
+        with gzip.open(path, "rt", encoding="utf-8") as f:
+            try:
+                tree = ET.parse(f)
+            except ET.ParseError:
+                continue
+            root = tree.getroot()
+            for comp in root.findall("component"):
+                comp_type = comp.get("type", "")
+                if comp_type not in ("desktop-application", "console-application"):
+                    continue
+                pkgname_el = comp.find("pkgname")
+                if pkgname_el is None or not pkgname_el.text:
+                    continue
+                pkgname = pkgname_el.text.strip()
+                if not pkgname:
+                    continue
+                cats_el = comp.find("categories")
+                if cats_el is None:
+                    continue
+                for cat_el in cats_el.findall("category"):
+                    if cat_el.text:
+                        group = CATEGORY_GROUP_MAP.get(cat_el.text, "Utilities")
+                        group_pkgs[group].add(pkgname)
+
+    # Merge extra curated categories (dedup across all groups)
+    all_appstream_pkgs = set()
+    for pkgs in group_pkgs.values():
+        all_appstream_pkgs.update(pkgs)
+
+    for group_name, pkg_list in EXTRA_CATEGORIES.items():
+        for pkg in pkg_list:
+            if pkg not in all_appstream_pkgs:
+                group_pkgs[group_name].add(pkg)
+
+    # Build ordered output
+    result = OrderedDict()
+    seen = set()
+    for g in GROUP_ORDER:
+        if g in group_pkgs:
+            result[g] = sorted(group_pkgs[g])
+            seen.add(g)
+    # Add extra categories after AppStream groups
+    for g in EXTRA_CATEGORIES:
+        if g in group_pkgs and g not in seen:
+            result[g] = sorted(group_pkgs[g])
+            seen.add(g)
+    # Any remaining
+    for g in sorted(group_pkgs.keys()):
+        if g not in seen:
+            result[g] = sorted(group_pkgs[g])
+
+    return result
+
+
+# ── pkgstats API helpers ──────────────────────────────────────────────────────
 
 def compute_months_back(n=6):
     """Return (start_month, end_month) in Ym format for last n months."""
@@ -126,7 +254,7 @@ def fetch_series(pkg, start_month, end_month, retries=3):
     for attempt in range(retries):
         try:
             req = urllib.request.Request(
-                url, headers={"User-Agent": "trending-linux-packages/1.0"}
+                url, headers={"User-Agent": "trending-linux-packages/2.0"}
             )
             with urllib.request.urlopen(req, timeout=15) as resp:
                 data = json.loads(resp.read())
@@ -145,77 +273,64 @@ def fetch_series(pkg, start_month, end_month, retries=3):
 
 
 def compute_slope(series):
-    """Compute linear regression slope from monthly popularity data.
-
-    Returns dict with slope, r_squared, first_pop, last_pop, points, series.
-    """
+    """Compute linear regression slope from monthly popularity data."""
     pops = [s.get("popularity", 0) for s in series if s.get("popularity") is not None]
     if len(pops) < 4:
         return None
-
     n = len(pops)
     x_vals = list(range(n))
     y_vals = pops
-
     mean_x = statistics.mean(x_vals)
     mean_y = statistics.mean(y_vals)
-
     num = sum((x - mean_x) * (y - mean_y) for x, y in zip(x_vals, y_vals))
     den = sum((x - mean_x) ** 2 for x in x_vals)
-
     if den == 0:
         return None
-
     slope = num / den
-
     y_pred = [mean_y + slope * (x - mean_x) for x in x_vals]
     ss_res = sum((y - yp) ** 2 for y, yp in zip(y_vals, y_pred))
     ss_tot = sum((y - mean_y) ** 2 for y in y_vals)
     r_squared = 1 - (ss_res / ss_tot) if ss_tot > 0 else 0
-
     return {
         "slope": round(slope, 4),
         "r_squared": round(r_squared, 4),
         "first_pop": pops[0],
         "last_pop": pops[-1],
         "points": len(pops),
-        "series": [
-            {"month": s["startMonth"], "pop": s.get("popularity", 0)}
-            for s in series
-        ],
+        "series": [{"month": s["startMonth"], "pop": s.get("popularity", 0)} for s in series],
     }
 
 
-def build_category_data(cat, start_month, end_month):
-    """Build trending data for one category."""
+def build_group_data(pkg_names, group_name, start_month, end_month):
+    """Build trending data for one group."""
     results = []
-    for pkg in cat["packages"]:
+    total = len(pkg_names)
+    for idx, pkg in enumerate(pkg_names):
+        if (idx + 1) % 50 == 0 or idx == 0:
+            print(f"    [{idx+1}/{total}] {pkg}", flush=True)
         series = fetch_series(pkg, start_month, end_month)
         if series is None or len(series) < 2:
             continue
         trend = compute_slope(series)
         if trend is None:
             continue
-        results.append(
-            {
-                "package": pkg,
-                **trend,
-            }
-        )
-        time.sleep(0.5)  # Rate limit courtesy
-
+        results.append({"package": pkg, **trend})
+        time.sleep(0.3)
     results.sort(key=lambda r: r["slope"], reverse=True)
     return results
 
 
+# ── Output formatting ─────────────────────────────────────────────────────────
+
 def format_markdown(all_data, end_month, overall_trending=None):
-    """Generate README-like markdown output."""
+    """Generate markdown output."""
     now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     nl = chr(10)
     lines = [
         "# Trending Linux Packages",
         "",
         "Auto-updated from [pkgstats.archlinux.de](https://pkgstats.archlinux.de/) API.",
+        "Categories from [AppStream](https://www.freedesktop.org/wiki/Distributions/AppStream/) metadata + curated lists.",
         f"Last updated: {now_str}",
         f"Time range: 6 months ending {end_month}",
         "",
@@ -225,38 +340,36 @@ def format_markdown(all_data, end_month, overall_trending=None):
         "---",
         "",
     ]
-
-    # Overall trending section (across all categories)
     if overall_trending:
-        lines.append("## Overall Trending")
+        lines.append("## Overall Trending (Top 30)")
         lines.append("")
-        lines.append("| Rank | Package | Category | Current Pop. | 6mo Ago Pop. | Slope (pts/mo) | R-squared |")
-        lines.append("|------|---------|----------|-------------|-------------|----------------|-----------|")
-        for i, pkg in enumerate(overall_trending[:20], 1):
+        lines.append("| # | Package | Category | Current Pop. | 6mo Ago Pop. | Slope | R-squared |")
+        lines.append("|---|---------|----------|-------------|-------------|-------|-----------|")
+        for i, pkg in enumerate(overall_trending[:30], 1):
             slope_str = f"{pkg['slope']:+.4f}"
             lines.append(
-                f"| {i} | `{pkg['package']}` | {pkg['category']} | {pkg['last_pop']}% | "
-                f"{pkg['first_pop']}% | {slope_str} | {pkg['r_squared']} |"
+                f"| {i} | `{pkg['package']}` | {pkg['category']} "
+                f"| {pkg['last_pop']}% | {pkg['first_pop']}% "
+                f"| {slope_str} | {pkg['r_squared']} |"
             )
         lines.append("")
         lines.append("---")
         lines.append("")
-
-    for cat_name, cat_data in all_data:
-        if not cat_data:
+    for group_name, group_data in all_data:
+        if not group_data:
             continue
-        lines.append(f"## {cat_name}")
+        pkg_count = len(group_data)
+        lines.append(f"## {group_name} ({pkg_count} packages)")
         lines.append("")
-        lines.append("| Rank | Package | Current Pop. | 6mo Ago Pop. | Slope (pts/mo) | R-squared |")
-        lines.append("|------|---------|-------------|-------------|----------------|-----------|")
-        for i, pkg in enumerate(cat_data, 1):
+        lines.append("| # | Package | Current Pop. | 6mo Ago Pop. | Slope | R-squared |")
+        lines.append("|---|---------|-------------|-------------|-------|-----------|")
+        for i, pkg in enumerate(group_data, 1):
             slope_str = f"{pkg['slope']:+.4f}"
             lines.append(
                 f"| {i} | `{pkg['package']}` | {pkg['last_pop']}% | "
                 f"{pkg['first_pop']}% | {slope_str} | {pkg['r_squared']} |"
             )
         lines.append("")
-
     lines.append("---")
     lines.append(
         "*Generated by "
@@ -266,51 +379,103 @@ def format_markdown(all_data, end_month, overall_trending=None):
 
 
 def format_json(all_data, overall_trending=None):
-    """Generate JSON output with full data."""
+    """Generate JSON output."""
     output = OrderedDict()
     if overall_trending:
         output["_overall"] = overall_trending[:50]
-    for cat_name, cat_data in all_data:
-        output[cat_name] = cat_data
+    for group_name, group_data in all_data:
+        output[group_name] = group_data
     return json.dumps(output, indent=2)
 
 
 def main():
     out_dir = os.environ.get("OUTPUT_DIR", ".")
-    os.makedirs(out_dir, exist_ok=True)
+
+    print("=== Parsing AppStream data ===", flush=True)
+    groups = parse_appstream()
+    total_pkgs = sum(len(v) for v in groups.values())
+    print(f"Found {len(groups)} groups, {total_pkgs} total packages", flush=True)
+    for g, pkgs in groups.items():
+        print(f"  {g}: {len(pkgs)} packages", flush=True)
 
     start_m, end_m = compute_months_back(6)
-    print(f"Time range: {start_m} to {end_m}", flush=True)
+    print(f"=== Time range: {start_m} to {end_m} ===", flush=True)
 
     all_data = OrderedDict()
-    for cat in CATEGORIES:
-        print(f"Processing: {cat['name']} ({len(cat['packages'])} packages)...", flush=True)
-        data = build_category_data(cat, start_m, end_m)
-        all_data[cat["name"]] = data
+    for group_name, pkg_names in groups.items():
+        pkg_list = sorted(pkg_names)
+        print(f"Processing: {group_name} ({len(pkg_list)} packages)...", flush=True)
+        data = build_group_data(pkg_list, group_name, start_m, end_m)
+        all_data[group_name] = data
         print(f"  -> {len(data)} packages with sufficient data", flush=True)
 
-    # Build overall trending (merge all categories, tag with category name)
+    # Build overall trending
     overall = []
-    for cat in CATEGORIES:
-        cat_data = all_data.get(cat["name"], [])
-        for entry in cat_data:
-            overall.append({**entry, "category": cat["name"]})
+    for group_name, group_data in all_data.items():
+        for entry in group_data:
+            overall.append({**entry, "category": group_name})
     overall.sort(key=lambda r: r["slope"], reverse=True)
     print(f"Overall trending: {len(overall)} packages across all categories", flush=True)
 
-    # Write markdown
+    # Write outputs
+    os.makedirs(out_dir, exist_ok=True)
+
     md = format_markdown(all_data.items(), end_m, overall_trending=overall)
     md_path = os.path.join(out_dir, "TRENDING.md")
     with open(md_path, "w") as f:
         f.write(md)
 
-    # Write JSON
     js = format_json(all_data.items(), overall_trending=overall)
     js_path = os.path.join(out_dir, "trending.json")
     with open(js_path, "w") as f:
         f.write(js)
 
+    # Also generate a README.md for the data repo with the overall top 10
+    readme_lines = [
+        "# Trending Linux Packages — Data",
+        "",
+        "Auto-updated trending Linux packages by category from "
+        "[pkgstats.archlinux.de](https://pkgstats.archlinux.de/).",
+        "",
+        "## Top 10 Trending Overall",
+        "",
+        "| # | Package | Category | Slope | Current |",
+        "|---|---------|----------|-------|---------|",
+    ]
+    for i, pkg in enumerate(overall[:10], 1):
+        readme_lines.append(
+            f"| {i} | `{pkg['package']}` | {pkg['category']} "
+            f"| {pkg['slope']:+.4f} | {pkg['last_pop']}% |"
+        )
+    readme_lines.extend([
+        "",
+        f"*Last updated: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}*",
+        "",
+        "## Files",
+        "",
+        "- `TRENDING.md` — Full per-category tables with all packages",
+        "- `trending.json` — Full machine-readable data",
+        "",
+        "## Format (trending.json)",
+        "",
+        "```json",
+        '{"_overall": [{"package": "hyprland", "slope": 1.44, "category": "Window Managers", ...}],',
+        ' "Audio & Video": [...],',
+        ' "Games": [...],',
+        "  ...",
+        "}",
+        "```",
+        "",
+        "**slope** = percentage points gain/loss per month (linear regression).",
+        "Packages ranked by slope descending within each category.",
+        "",
+    ])
+    readme_path = os.path.join(out_dir, "README.md")
+    with open(readme_path, "w") as f:
+        f.write(chr(10).join(readme_lines))
+
     print(f"Done. Output in {out_dir}/", flush=True)
+    print(f"  README.md ({sum(len(l)+1 for l in readme_lines)} chars)")
     print(f"  TRENDING.md ({len(md)} chars)")
     print(f"  trending.json ({len(js)} chars)")
 
