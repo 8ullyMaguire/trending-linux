@@ -18,6 +18,14 @@ from collections import OrderedDict, defaultdict
 from datetime import datetime, timezone
 from xml.etree import ElementTree as ET
 
+# ── Recommendation config (overridable via env vars) ─────────────────────────
+TOP_N = int(os.environ.get("TOP_N", "100"))
+POPULARITY_WEIGHT = float(os.environ.get("POPULARITY_WEIGHT", "1.0"))
+SLOPE_WEIGHT = float(os.environ.get("SLOPE_WEIGHT", "1.0"))
+# Score = POPULARITY_WEIGHT * pop_percentile + SLOPE_WEIGHT * slope_percentile
+# Higher = more recommended. Both metrics are 0-100 percentiles, so
+# weights are directly comparable (e.g. 1:1 = equal importance).
+
 # ── AppStream data paths ─────────────────────────────────────────────────────
 APPS_DIR = "/usr/share/swcatalog/xml"
 
@@ -420,6 +428,34 @@ def main():
     overall.sort(key=lambda r: r["slope"], reverse=True)
     print(f"Overall trending: {len(overall)} packages across all categories", flush=True)
 
+    # Build recommended list using percentile-ranked scores
+    def percentile_rank(values, key):
+        """Return percentile (0-100) of each item's key value."""
+        sorted_vals = sorted(values, key=key)
+        n = len(sorted_vals)
+        ranks = {}
+        for i, v in enumerate(sorted_vals):
+            pct = i / (n - 1) * 100 if n > 1 else 100
+            # Use package name as stable identifier
+            ident = v["package"]
+            ranks[ident] = round(pct, 1)
+        return ranks
+
+    pop_percentiles = percentile_rank(overall, key=lambda r: r["last_pop"])
+    slope_percentiles = percentile_rank(overall, key=lambda r: r["slope"])
+
+    for pkg in overall:
+        pkg["pop_percentile"] = pop_percentiles[pkg["package"]]
+        pkg["slope_percentile"] = slope_percentiles[pkg["package"]]
+        pkg["recommended_score"] = round(
+            pop_percentiles[pkg["package"]] * POPULARITY_WEIGHT
+            + slope_percentiles[pkg["package"]] * SLOPE_WEIGHT,
+            1,
+        )
+    recommended = sorted(overall, key=lambda r: r["recommended_score"], reverse=True)
+    top_n = min(TOP_N, len(recommended))
+    recommended = recommended[:top_n]
+
     # Write outputs
     os.makedirs(out_dir, exist_ok=True)
 
@@ -432,6 +468,19 @@ def main():
     js_path = os.path.join(out_dir, "trending.json")
     with open(js_path, "w") as f:
         f.write(js)
+
+    # Write recommended.txt — one package name per line, easy to curl | pacman -S
+    rec_txt_path = os.path.join(out_dir, "recommended.txt")
+    with open(rec_txt_path, "w") as f:
+        for pkg in recommended:
+            f.write(pkg["package"] + chr(10))
+    print(f"  recommended.txt ({top_n} packages)", flush=True)
+
+    # Write recommended.json — full details with scores
+    rec_json_path = os.path.join(out_dir, "recommended.json")
+    with open(rec_json_path, "w") as f:
+        json.dump(recommended, f, indent=2)
+    print(f"  recommended.json ({len(json.dumps(recommended))} chars)", flush=True)
 
     # Also generate a README.md for the data repo with the overall top 10
     readme_lines = [
@@ -454,10 +503,42 @@ def main():
         "",
         f"*Last updated: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}*",
         "",
+        "## Popular Installation Picks",
+        "",
+        f"[`recommended.txt`](recommended.txt) — Top {top_n} recommended packages to install",
+        f"on a fresh system, based on a score that balances popularity and growth trend.",
+        "One package per line — pipe directly into pacman:",
+        "",
+        "```bash",
+        f"curl -sfL https://git.disroot.org/hirrolot19/trending-linux-packages-data/raw/branch/main/recommended.txt |",
+        "  sudo pacman -S --needed -",
+        "```",
+        "",
+        f"[`recommended.json`](recommended.json) — Same list with full metrics.",
+        "",
+        "### Score formula",
+        "",
+        "```",
+        f"score = pop_percentile * {POPULARITY_WEIGHT} + slope_percentile * {SLOPE_WEIGHT}",
+        "```",
+        "",
+        "Both `pop_percentile` and `slope_percentile` are 0-100 ranks (100 = best)",
+        "computed across all ~1300 packages. Default weights 1:1 give equal importance",
+        "to how widely used a package is vs how fast it's growing.",
+        "",
+        "Tweak the weights and regenerate by editing the config at the top",
+        f"of [collector.py](https://git.disroot.org/hirrolot19/trending-linux-packages/src/branch/main/src/collector.py)",
+        "and running:",
+        "```bash",
+        f"TOP_N=50 POPULARITY_WEIGHT=0.5 SLOPE_WEIGHT=2 python3 src/collector.py",
+        "```",
+        "",
         "## Files",
         "",
         "- `TRENDING.md` — Full per-category tables with all packages",
         "- `trending.json` — Full machine-readable data",
+        "- `recommended.txt` — Top N packages by combined score (one per line)",
+        "- `recommended.json` — Same list with full metrics",
         "",
         "## Format (trending.json)",
         "",
