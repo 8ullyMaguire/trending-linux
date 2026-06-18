@@ -26,6 +26,14 @@ All 1,275 packages ranked by a score that balances popularity percentile + growt
 TOP_N=50 SLOPE_WEIGHT=2 python3 src/collector.py
 ```
 
+**The math is still naive though.** Right now it's just `pop_percentile * w1 + slope_percentile * w2` — which works but ignores a bunch of things that would make the rankings smarter:
+- A package at 1% popularity with +0.8 slope is clearly an emerging tool, but the percentile system buries it because it's in the bottom decile for popularity
+- Seasonality isn't modeled — some packages spike in December (games on sale, new devs on winter break) and that looks like a trend
+- No confidence interval on the slope — a package with 3 data points gets the same treatment as one with 7
+- No penalty for high variance — a package that bounces wildly isn't the same as one that's steadily climbing
+
+I'd love PRs or issues discussing better scoring functions. The recommendation config is the first 5 lines of the collector — easy to experiment with. If you've done work on ranking with sparse time-series data, I'd especially appreciate input.
+
 **What the data is showing right now:**
 
 The top 10 recommended packages by combined score: cmake, mpv, qt6-tools, pavucontrol, v4l-utils, firefox, steam, clang, jdk-openjdk, vim. These are packages that are both very widely used AND gaining users — solid picks for any new system.
