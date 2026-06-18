@@ -19,7 +19,7 @@ from datetime import datetime, timezone
 from xml.etree import ElementTree as ET
 
 # ── Recommendation config (overridable via env vars) ─────────────────────────
-TOP_N = int(os.environ.get("TOP_N", "100"))
+TOP_N = int(os.environ.get("TOP_N", "0"))  # 0 = all packages
 POPULARITY_WEIGHT = float(os.environ.get("POPULARITY_WEIGHT", "1.0"))
 SLOPE_WEIGHT = float(os.environ.get("SLOPE_WEIGHT", "1.0"))
 # Score = POPULARITY_WEIGHT * pop_percentile + SLOPE_WEIGHT * slope_percentile
@@ -469,12 +469,17 @@ def main():
     with open(js_path, "w") as f:
         f.write(js)
 
-    # Write recommended.txt — one package name per line, easy to curl | pacman -S
+    # Build recommended list (sorted by score, all packages)
+    recommended = sorted(overall, key=lambda r: r["recommended_score"], reverse=True)
+    if TOP_N > 0:
+        recommended = recommended[:TOP_N]
+
+    # Write recommended.txt — all packages sorted by score, one per line
     rec_txt_path = os.path.join(out_dir, "recommended.txt")
     with open(rec_txt_path, "w") as f:
         for pkg in recommended:
             f.write(pkg["package"] + chr(10))
-    print(f"  recommended.txt ({top_n} packages)", flush=True)
+    print(f"  recommended.txt ({len(recommended)} packages)", flush=True)
 
     # Write recommended.json — full details with scores
     rec_json_path = os.path.join(out_dir, "recommended.json")
@@ -505,13 +510,17 @@ def main():
         "",
         "## Popular Installation Picks",
         "",
-        f"[`recommended.txt`](recommended.txt) — Top {top_n} recommended packages to install",
-        f"on a fresh system, based on a score that balances popularity and growth trend.",
-        "One package per line — pipe directly into pacman:",
+        f"[`recommended.txt`](recommended.txt) — All {len(recommended)} packages sorted by score.",
+        f"One per line, pipe through `head` to pick your top N:",
         "",
         "```bash",
+        "# Install top 100",
         f"curl -sfL https://git.disroot.org/hirrolot19/trending-linux-packages-data/raw/branch/main/recommended.txt |",
-        "  sudo pacman -S --needed -",
+        "  head -100 | sudo pacman -S --needed -",
+        "",
+        "# Or top 50",
+        f"curl -sfL https://git.disroot.org/hirrolot19/trending-linux-packages-data/raw/branch/main/recommended.txt |",
+        "  head -50 | sudo pacman -S --needed -",
         "```",
         "",
         f"[`recommended.json`](recommended.json) — Same list with full metrics.",
@@ -526,11 +535,9 @@ def main():
         "computed across all ~1300 packages. Default weights 1:1 give equal importance",
         "to how widely used a package is vs how fast it's growing.",
         "",
-        "Tweak the weights and regenerate by editing the config at the top",
-        f"of [collector.py](https://git.disroot.org/hirrolot19/trending-linux-packages/src/branch/main/src/collector.py)",
-        "and running:",
+        "Tweak the limit and weights by running with env vars:",
         "```bash",
-        f"TOP_N=50 POPULARITY_WEIGHT=0.5 SLOPE_WEIGHT=2 python3 src/collector.py",
+        "TOP_N=50 POPULARITY_WEIGHT=0.5 SLOPE_WEIGHT=2 python3 src/collector.py",
         "```",
         "",
         "## Files",
