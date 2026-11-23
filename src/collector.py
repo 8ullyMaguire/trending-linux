@@ -329,6 +329,25 @@ def compute_slope(series):
     }
 
 
+def impact_score(entry):
+    """Rank growth by significance and reach, not by raw slope.
+
+    A slope is only evidence of growth when its 95% interval excludes zero.
+    Among those, a percentage-point move in a package used by 10% of machines
+    matters more than the same move in one used by 0.01%. The score is
+    slope * last_population, in percentage-points-per-month times percent.
+    """
+    lo, hi = entry.get("slope_interval", [entry["slope"], entry["slope"]])
+    if lo <= 0 <= hi:
+        return 0.0
+    return entry["slope"] * max(0.0, entry.get("last_pop", 0) or 0)
+
+
+def sort_by_impact(rows):
+    """Descending impact, deterministic name tie-break."""
+    return sorted(rows, key=lambda r: (-impact_score(r), r["package"]))
+
+
 def build_group_data(pkg_names, group_name, start_month, end_month):
     """Build trending data for one group."""
     results = []
@@ -344,8 +363,7 @@ def build_group_data(pkg_names, group_name, start_month, end_month):
             continue
         results.append({"package": pkg, **trend})
         time.sleep(0.3)
-    results.sort(key=lambda r: r["slope"], reverse=True)
-    return results
+    return sort_by_impact(results)
 
 
 # ── Output formatting ─────────────────────────────────────────────────────────
@@ -371,14 +389,14 @@ def format_markdown(all_data, end_month, overall_trending=None):
     if overall_trending:
         lines.append("## Overall Trending (Top 30)")
         lines.append("")
-        lines.append("| # | Package | Category | Current Pop. | 6mo Ago Pop. | Slope ±95% CI | R-squared |")
-        lines.append("|---|---------|----------|-------------|-------------|---------------|-----------|")
+        lines.append("| # | Package | Category | Current Pop. | 6mo Ago Pop. | Slope ±95% CI | Impact | R-squared |")
+        lines.append("|---|---------|----------|-------------|-------------|---------------|--------|-----------|")
         for i, pkg in enumerate(overall_trending[:30], 1):
             slope_str = f"{pkg['slope']:+.4f} ± {pkg['slope_ci95']:.4f}"
             lines.append(
                 f"| {i} | `{pkg['package']}` | {pkg['category']} "
                 f"| {pkg['last_pop']}% | {pkg['first_pop']}% "
-                f"| {slope_str} | {pkg['r_squared']} |"
+                f"| {slope_str} | {impact_score(pkg):.4f} | {pkg['r_squared']} |"
             )
         lines.append("")
         lines.append("---")
@@ -389,13 +407,13 @@ def format_markdown(all_data, end_month, overall_trending=None):
         pkg_count = len(group_data)
         lines.append(f"## {group_name} ({pkg_count} packages)")
         lines.append("")
-        lines.append("| # | Package | Current Pop. | 6mo Ago Pop. | Slope ±95% CI | R-squared |")
-        lines.append("|---|---------|-------------|-------------|---------------|-----------|")
+        lines.append("| # | Package | Current Pop. | 6mo Ago Pop. | Slope ±95% CI | Impact | R-squared |")
+        lines.append("|---|---------|-------------|-------------|---------------|--------|-----------|")
         for i, pkg in enumerate(group_data, 1):
             slope_str = f"{pkg['slope']:+.4f} ± {pkg['slope_ci95']:.4f}"
             lines.append(
                 f"| {i} | `{pkg['package']}` | {pkg['last_pop']}% | "
-                f"{pkg['first_pop']}% | {slope_str} | {pkg['r_squared']} |"
+                f"{pkg['first_pop']}% | {slope_str} | {impact_score(pkg):.4f} | {pkg['r_squared']} |"
             )
         lines.append("")
     lines.append("---")
@@ -445,7 +463,7 @@ def main():
             if entry["package"] not in seen_pkgs:
                 seen_pkgs.add(entry["package"])
                 overall.append({**entry, "category": group_name})
-    overall.sort(key=lambda r: r["slope"], reverse=True)
+    overall = sort_by_impact(overall)
     print(f"Overall trending: {len(overall)} packages across all categories", flush=True)
 
     # Build recommended list using percentile-ranked scores
