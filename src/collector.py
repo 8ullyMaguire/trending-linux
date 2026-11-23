@@ -366,6 +366,26 @@ def build_group_data(pkg_names, group_name, start_month, end_month):
     return sort_by_impact(results)
 
 
+def dated_snapshot_path(out_dir, end_month):
+    """A stable per-month path for a generated report; never the live TRENDING.md."""
+    stamp = str(end_month)
+    if len(stamp) == 6 and stamp.isdigit():
+        stamp = f"{stamp[:4]}-{stamp[4:]}"
+    return os.path.join(out_dir, "snapshots", f"TRENDING-{stamp}.md")
+
+
+def write_report(md, out_dir, end_month):
+    """Write the live report and keep a dated copy so the trend has its own history."""
+    live = os.path.join(out_dir, "TRENDING.md")
+    with open(live, "w") as f:
+        f.write(md)
+    snapshot = dated_snapshot_path(out_dir, end_month)
+    os.makedirs(os.path.dirname(snapshot), exist_ok=True)
+    with open(snapshot, "w") as f:
+        f.write(md)
+    return live, snapshot
+
+
 # ── Output formatting ─────────────────────────────────────────────────────────
 
 def format_markdown(all_data, end_month, overall_trending=None):
@@ -498,9 +518,8 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
 
     md = format_markdown(all_data.items(), end_m, overall_trending=overall)
-    md_path = os.path.join(out_dir, "TRENDING.md")
-    with open(md_path, "w") as f:
-        f.write(md)
+    md_path, snapshot_path = write_report(md, out_dir, end_m)
+    print(f"  {os.path.basename(snapshot_path)} (dated snapshot)", flush=True)
 
     js = format_json(all_data.items(), overall_trending=overall)
     js_path = os.path.join(out_dir, "trending.json")
