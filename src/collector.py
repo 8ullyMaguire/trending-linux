@@ -9,6 +9,7 @@ Fetches 6-month popularity trends via linear regression.
 
 import gzip
 import json
+import math
 import os
 import statistics
 import time
@@ -280,6 +281,16 @@ def fetch_series(pkg, start_month, end_month, retries=3):
     return None
 
 
+def _t95(df):
+    """Two-sided 95% t critical value for small samples; 1.96 above df=30."""
+    table = {1: 12.706, 2: 4.303, 3: 3.182, 4: 2.776, 5: 2.571, 6: 2.447,
+             7: 2.365, 8: 2.306, 9: 2.262, 10: 2.228, 15: 2.131, 20: 2.086,
+             30: 2.042}
+    if df >= 30:
+        return 1.96
+    return table[df] if df in table else table[max(k for k in table if k < df)]
+
+
 def compute_slope(series):
     """Compute linear regression slope from monthly popularity data."""
     pops = [s.get("popularity", 0) for s in series if s.get("popularity") is not None]
@@ -299,8 +310,17 @@ def compute_slope(series):
     ss_res = sum((y - yp) ** 2 for y, yp in zip(y_vals, y_pred))
     ss_tot = sum((y - mean_y) ** 2 for y in y_vals)
     r_squared = 1 - (ss_res / ss_tot) if ss_tot > 0 else 0
+    # R-squared says how much of the variance the line fits; it says nothing
+    # about how precisely the slope is known. The slope standard error is the
+    # uncertainty. n >= 4 means df = n-2 >= 2, so the residual-variance
+    # denominator is safe here.
+    slope_se = math.sqrt((ss_res / (n - 2)) / den)
+    ci_half = _t95(n - 2) * slope_se
     return {
         "slope": round(slope, 4),
+        "slope_se": round(slope_se, 4),
+        "slope_ci95": round(ci_half, 4),
+        "slope_interval": [round(slope - ci_half, 4), round(slope + ci_half, 4)],
         "r_squared": round(r_squared, 4),
         "first_pop": pops[0],
         "last_pop": pops[-1],
@@ -351,10 +371,10 @@ def format_markdown(all_data, end_month, overall_trending=None):
     if overall_trending:
         lines.append("## Overall Trending (Top 30)")
         lines.append("")
-        lines.append("| # | Package | Category | Current Pop. | 6mo Ago Pop. | Slope | R-squared |")
-        lines.append("|---|---------|----------|-------------|-------------|-------|-----------|")
+        lines.append("| # | Package | Category | Current Pop. | 6mo Ago Pop. | Slope ±95% CI | R-squared |")
+        lines.append("|---|---------|----------|-------------|-------------|---------------|-----------|")
         for i, pkg in enumerate(overall_trending[:30], 1):
-            slope_str = f"{pkg['slope']:+.4f}"
+            slope_str = f"{pkg['slope']:+.4f} ± {pkg['slope_ci95']:.4f}"
             lines.append(
                 f"| {i} | `{pkg['package']}` | {pkg['category']} "
                 f"| {pkg['last_pop']}% | {pkg['first_pop']}% "
@@ -369,10 +389,10 @@ def format_markdown(all_data, end_month, overall_trending=None):
         pkg_count = len(group_data)
         lines.append(f"## {group_name} ({pkg_count} packages)")
         lines.append("")
-        lines.append("| # | Package | Current Pop. | 6mo Ago Pop. | Slope | R-squared |")
-        lines.append("|---|---------|-------------|-------------|-------|-----------|")
+        lines.append("| # | Package | Current Pop. | 6mo Ago Pop. | Slope ±95% CI | R-squared |")
+        lines.append("|---|---------|-------------|-------------|---------------|-----------|")
         for i, pkg in enumerate(group_data, 1):
-            slope_str = f"{pkg['slope']:+.4f}"
+            slope_str = f"{pkg['slope']:+.4f} ± {pkg['slope_ci95']:.4f}"
             lines.append(
                 f"| {i} | `{pkg['package']}` | {pkg['last_pop']}% | "
                 f"{pkg['first_pop']}% | {slope_str} | {pkg['r_squared']} |"
