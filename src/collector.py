@@ -403,6 +403,10 @@ def format_markdown(all_data, end_month, overall_trending=None):
         "Ranked by **popularity growth slope** - how fast a package is gaining users.",
         "Slope = percentage point change per month (linear regression).",
         "",
+        "Method: OLS regression over >=4 monthly pkgstats popularity points; ± is a two-sided 95% confidence interval.",
+        "Impact = slope x current population when the 95% interval excludes zero; otherwise 0.",
+        "Limit: pkgstats is opt-in - shares describe Arch Linux systems running pkgstats, not all Arch installs; absence is not evidence of no use.",
+        "",
         "---",
         "",
     ]
